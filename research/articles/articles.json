@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T07:23:48.399048",
-    "total_articles": 761,
-    "last_search_date": "2026-12-02"
+    "last_updated": "2026-12-03T12:09:18.215619",
+    "total_articles": 762,
+    "last_search_date": "2026-12-03"
   },
   "articles": [
     {
@@ -1904,7 +1904,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1007/s10610-019-09416-4",
       "url": "https://openalex.org/W2948221424",
-      "citation_count": 169,
+      "citation_count": 172,
       "search_query": "incumbent advantage procurement tender steering",
       "source": "openalex",
       "date_found": "2026-02-08T13:17:36.500519"
@@ -2562,7 +2562,7 @@
       "abstract": "Purpose The purpose of this research is to explore the effects of supplier selection method on key procurement outcomes such as procurement lead time (PLT), supplier performance and buyer team size. Design/methodology/approach Data were collected from a sample of 124 archival contract records from the US Department of Defense. A multiple regression model and multivariate analysis of covariance/analysis of covariance models were used to test the effects of source selection method on pertinent procurement outcomes. Findings The trade-off (TO) source selection method increases PLT, as does the number of evaluation factors and the number of proposals received. Substantially larger sourcing teams are also associated with the TO source selection method. Nonetheless, the TO method results in better supplier performance. Practical implications TO source selections yield superior supplier performance than low-bidder methods. However, they are costly in terms of time and personnel. Any assessment of supplier value should consider not only the price premium for higher performance but also the transaction costs associated with the TO method. Originality/value Very little research addresses a buying team’s evaluation of supplier-offered value ex ante and whether that value assessment materializes into actual value-added supplier performance. Low bidder tactics are pervasive, but price (i.e. sacrifice) is only one component of value. Benefits from superior supplier performance may yield greater overall value. If value is critical to the buyer, a TO source selection method – versus a low-bidder approach – is the appropriate tool because of higher supplier performance ex post.",
       "doi": "https://doi.org/10.1108/jdal-05-2017-0006",
       "url": "https://openalex.org/W2793320768",
-      "citation_count": 13,
+      "citation_count": 14,
       "search_query": "LPTA lowest price technically acceptable outcomes",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:30.128485"
@@ -3962,7 +3962,7 @@
       "abstract": "Policy-makers in the EU have increasingly emphasised the role of public procurement as a policy instrument that can be used to stimulate innovation. This development reflects and responds to a growing concern among EU member states about how to maintain competitive advantage in an economic environment increasingly subject to global competition. To contribute to these emerging policies, this paper develops an innovation theory-based approach regarding public procurement of innovations, by elaborating an institutional focus. In contrast to current institutional approaches in innovation studies, the approach applied here brings in the often neglected endogenous perspective. The empirical studies cited in this paper suggest that the needs of endogenous, or informal, institutions also need to be taken into account in order to understand better the institutional set-up enabling public procurement of innovations.",
       "doi": "https://doi.org/10.3152/030234209x442025",
       "url": "https://openalex.org/W2038051007",
-      "citation_count": 211,
+      "citation_count": 212,
       "search_query": "competition public procurement innovation",
       "source": "openalex",
       "date_found": "2026-02-08T13:18:04.513731"
@@ -6173,7 +6173,7 @@
       "abstract": "ABSTRACT The government requires its suppliers to have certain internal information processes to reduce uncertainty about their ability to fulfill their commitments. I argue that these requirements improve suppliers' internal information, which leads to better external reporting. Using a dataset of U.S. government contracts, I find a positive relation between government contract awards and firms' external reporting quality. Consistent with procurement-related requirements driving this relation, I find that firms improve their external reporting when they begin contracting with the government, and that the magnitude of the improvement varies predictably with contract characteristics imposing greater requirements on contractors' internal information processes. Finally, I use the establishment of the Cost Accounting Standards Board in 1970 as a shock to contractors' internal information requirements, and find greater improvements in external reporting among firms subject to the CASB. Overall, these results suggest that the government as a customer contributes to shaping firms' information environments.",
       "doi": "https://doi.org/10.2308/tar-2018-0343",
       "url": "https://openalex.org/W2900863162",
-      "citation_count": 195,
+      "citation_count": 196,
       "source": "openalex",
       "id": "df4a9434e897d7ca69d815b3a19fe661",
       "date_found": "2026-06-09T12:30:10.160002",
@@ -6187,7 +6187,7 @@
       "abstract": "Public procurement accounts for a significant proportion of overall demand for goods and services and is increasingly seen as an attractive and feasible instrument for furthering the goals of innovation policy. However, public procurement is already expected to address a wide range of social goals. Much of the current debate about harnessing procurement to promote innovation draws upon a limited set of examples which are not representative of the bulk of public purchasing and tend to downplay diversity in procurement practices and in the types of goods and services procured. They also downplay diversity in the nature of innovations and in the range of ways that procurement can impact upon innovation. A one-size-fits-all model is unlikely to work across all procurement contexts yet all types of public procurement are likely to have impacts upon innovation by shaping the demand environment in which suppliers innovate and compete. We propose a framework and typology based on the nature of the goods and services procured in order to explore the potential impacts upon markets and innovation of each. We conclude that public purchasing should first and foremost remain concerned with proximate public policy goals and that, rather than trying to co-opt public procurement into the innovation policy toolbox, policy-makers should focus on promoting innovation-friendly practices across all types of procurement at all levels of governance. © 2010 Taylor &amp; Francis.",
       "doi": "https://doi.org/10.1080/09654310903343567",
       "url": "https://openalex.org/W2050318169",
-      "citation_count": 630,
+      "citation_count": 632,
       "source": "openalex",
       "id": "8ed4cd13630f3ace46f53fdb1cd889d9",
       "date_found": "2026-06-09T12:30:10.160023",
@@ -8805,7 +8805,7 @@
       "abstract": "Abstract Close ties between government authorities and private firms are often the object of suspicion, but a systematic understanding of when they arise is still missing. This article uses machine learning tools to analyze a large dataset of public contracts from across Europe, in order to identify the conditions under which close connections, defined both in terms of repeated interaction, as well as geographical dispersion, appear. Previous theoretical results suggest that close ties should emerge as an enforcement mechanism in settings characterized by weak outside enforcement, such as those involving corruption. Results from random forest models show support for this hypothesis, along with identifying other structural determinants of the outcome. The most striking finding is that even after accounting for numerous potential confounders, major differences in terms of average diversity levels between countries persist, and these differences map onto an indicator of governance quality and corruption, but not at all on income per capita. These findings point to the centrality of the structure of interactions between private and public actors for understanding governance outcomes.",
       "doi": "https://doi.org/10.1017/bap.2019.1",
       "url": "https://openalex.org/W2944217962",
-      "citation_count": 24,
+      "citation_count": 25,
       "source": "openalex",
       "id": "f93f0cfdcf03ff1cacc1fc7ac1c87d07",
       "date_found": "2026-10-03T14:27:44.952282",
@@ -9449,7 +9449,7 @@
       "abstract": "Public procurement, a critical but often overlooked aspect of governance, plays a pivotal role in steering the acquisition of goods, services and the commissioning of public works. Our study, analyzing over one million public procurement contracts from the Portuguese public administration, applies network science to unravel the complexities of this market. We uncover a market characterized by highly modular and hierarchical networks, with notable service specialization, regional diversity, and entity diversification. Our findings reveal a clear pattern: firms occupying influential positions within the networks consistently achieve higher earnings per bid. This disparity in earnings indicates a market where competition is constrained and entry barriers for new firms are high. Similarly, markets in the Portuguese public procurement system exhibit high levels of concentration, which raises both integrity and supplier risks that should be monitored by policymakers. The empirical framework developed in this article contributes to a growing body of literature that analyzes the levels of competition in public procurement systems. The network-based method applied here facilitates the analysis of firms’ positioning within their network of competitors and helps to quantify firm capabilities in a way that moves beyond a monolithic view of firm size and market power.",
       "doi": "https://doi.org/10.1140/epjds/s13688-025-00543-z",
       "url": "https://openalex.org/W4409055258",
-      "citation_count": 14,
+      "citation_count": 16,
       "source": "openalex",
       "id": "abde6807cee87a3c7636385108dd5413",
       "date_found": "2026-10-03T14:27:55.297054",
@@ -9631,7 +9631,7 @@
       "abstract": "Despite the plethora of studies examining the cost performance of transport projects, we still do not fully understand why they exceed their agreed price for construction. A lack of an in-depth exploration of context has contributed to this lack of understanding. In this paper, we seek to provide a context as to why the construction costs of transport projects experience increases from their contract award. We adopt sense-making approach, which is qualitative in nature, to examine the performance and financial reviews for eight transport projects constructed by an Australian contractor. The reviews are checkpoints undertaken during the construction of projects to monitor actual costs and forecasted profits for the contractor. The reviews are performed at the 50% and 75% milestones of a project's forecasted schedule by a team independent from the contractor's organization. We look into context states of projects such as their programme, quality, safety, design, and management. We use a context breakdown structure to uncover the ‘contexts within contexts’ that significantly contribute increases to construction costs. We reveal that the mean forecasted contractor margin was almost 9%, which reinforces the belief that there is a lack of competition in the marketplace. Overall, the hierarchy of contexts within contexts we unravel provides further understanding as to why transport projects experience increases in their construction costs. Considering the nature of the recurring contexts that we identify, we recommend that governments re-calibrate their approaches to procuring their transport projects. We suggest that they embrace negotiated contracts, alliance contracting, leadership and resourcing strategy, and work toward establishing a generative culture in the projects they procure.",
       "doi": "https://doi.org/10.1016/j.retrec.2021.101062",
       "url": "https://openalex.org/W3136838681",
-      "citation_count": 47,
+      "citation_count": 48,
       "source": "openalex",
       "id": "6aa4cbda15f015ac35f95d45c3706332",
       "date_found": "2026-10-03T14:27:57.806961",
@@ -9981,7 +9981,7 @@
       "abstract": "Abstract Public procurement accounts for a very large share of most economies worldwide. This conceptual article argues that the key to achieving more innovations when pursuing public procurement is to describe problems to be solved or functions to be fulfilled (functional procurement) instead of describing the products to be bought (product procurement). Contracting authorities need to identify the problems that policy should address. The new products (innovations) solving the problems are to be designed by the potential innovators/suppliers, not by public procurers. Hence, the societal needs and problems must be translated and transformed into functional requirements. Functional procurement is allowed in European regulations, and therefore, there are no legal obstacles to use it for innovation policy purposes. Furthermore, it leads to increased competition not only among potential suppliers of similar products, but also among different products that solve the same problem.",
       "doi": "https://doi.org/10.1093/scipol/scaa046",
       "url": "https://openalex.org/W3047236217",
-      "citation_count": 90,
+      "citation_count": 91,
       "source": "openalex",
       "id": "95699c991b8e911438a4a23645dfcd2d",
       "date_found": "2026-10-05T18:57:27.658322",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 145,
+      "citation_count": 148,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10658,6 +10658,20 @@
       "id": "3dd948f606f86dabd45cd6dd6147d2df",
       "date_found": "2026-12-02T07:23:30.195101",
       "search_query": "best value source selection government procurement"
+    },
+    {
+      "title": "Effect of Supplier Risk Mitigation Strategies on Performance of the Procurement Function in the County Government of Nakuru, Kenya",
+      "authors": "Kipkoech Kemboi; Duncan Nyakundi Nyaberi",
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "There have been inefficiencies in public procurement in the county governments of Kenya even after the coming into force of the Public Procurement and Asset Disposal Act (2015) and its regulations. The main problems are long lead times, delays in deliveries and approvals, among others. This study sought to evaluate the effect of supplier risk mitigation strategies on the performance of the procurement function in the County Government of Nakuru. The specific objectives were to examine the effect of supplier selection criteria, supplier diversification, contractual risk transfer and supplier development programs on procurement performance in the County Government of Nakuru. The study relied on Transaction Cost Economics (TCE) theory as its main theoretical framework, which provided a unifying basis for studying how governance systems reduce the transaction costs of search, bargaining, monitoring and enforcement in supplier management. A quantitative survey design was used. Primary data were collected through structured questionnaires from 100 officers made up of procurement officers, supply chain managers, accountants and project managers from the County Government of Nakuru. A census was adopted owing to the small size of the population, and 90 questionnaires were returned, giving a response rate of 90%. Data were analysed using descriptive statistics, Spearman's rank-order correlation and ordinal logistic regression. The ordinal regression model was statistically significant (χ² = 199.515, df = 4, p < .001), with a Nagelkerke pseudo R² of 0.998, indicating strong explanatory power. All four strategies had positive and significant effects on procurement performance: supplier selection criteria (β = 7.687, p < .001), supplier diversification (β = 6.581, p < .001), supplier development programs (β = 5.966, p < .001) and contractual risk transfer (β = 4.855, p < .001). The study concludes that the application of appropriate supplier risk mitigation practices plays an important role in better procurement performance. The study recommends that the County Government should improve its supplier evaluation process, develop alternative suppliers for important goods and services, develop good risk-sharing arrangements through contracts and conduct supplier development programs. Keywords: Supplier Risk Mitigation, Supplier Selection Criteria, Supplier Diversification, Contractual Risk Transfer, Supplier Development Programs, Procurement Performance",
+      "doi": "https://doi.org/10.5281/zenodo.24391456",
+      "url": "https://openalex.org/W7237256995",
+      "citation_count": 0,
+      "source": "openalex",
+      "id": "f9a132dc2127a6971d1c5352222291fe",
+      "date_found": "2026-12-03T12:09:09.622695",
+      "search_query": "procurement administrative lead time PALT"
     }
   ]
 }
