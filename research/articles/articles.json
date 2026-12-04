@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T12:09:18.215619",
+    "last_updated": "2026-12-04T18:33:15.004575",
     "total_articles": 762,
-    "last_search_date": "2026-12-03"
+    "last_search_date": "2026-12-04"
   },
   "articles": [
     {
@@ -6663,7 +6663,7 @@
       "abstract": "The COVID-19 pandemic has unleashed unprecedented and complex public policy issues. One that has emerged as a challenge for many countries globally is how to ensure the efficient and effective procurement of quality medical supplies. Existing corruption pressures on procurement-everything from undue influence to the outright bribery of public officials-has been amplified by the pandemic, and thus demands commensurate policy responses. We argue that transparency and accountability in procurement are essential to preventing the corruption risks that threaten the health and well-being of populations.",
       "doi": "https://doi.org/10.1186/s40545-020-00256-w",
       "url": "https://openalex.org/W3085108930",
-      "citation_count": 73,
+      "citation_count": 74,
       "source": "openalex",
       "id": "28663666190ea6241565d8474a9e7909",
       "date_found": "2026-06-09T12:30:19.597674",
@@ -7797,7 +7797,7 @@
       "abstract": "Insolvency has become endemic in the Australian construction industry. The scale of the problem has reached such proportions that both the NSW Parliament and the Senate have, in recent times, commissioned inquiries into construction insolvency. This paper aims to identify the reasons as to why the construction industry is so susceptible to insolvency, evaluate the effectiveness of any existing insolvency protection measures available to construction firms, and to identify proposed future measures to address the factors causing construction insolvency. The results of a questionnaire survey designed to discover the extent of the construction insolvency problem, as well as building contractors’ views with respect to the causes and regulation of construction insolvency, in South Australia are presented. The research found that there is an appetite amongst building contractors for the introduction of further regulation to address construction insolvency. Further, although the research found underbidding to be the biggest contributory factor towards construction insolvency, it appears to be the most difficult factor to address through regulation which explains the paucity of recommendations which directly address underbidding emanating from the Senate inquiry in 2015.",
       "doi": "https://doi.org/10.5130/ajceb.v16i3.5113",
       "url": "https://openalex.org/W2519536194",
-      "citation_count": 24,
+      "citation_count": 25,
       "source": "openalex",
       "id": "baeb62e3dd68557e08a48088697bb4c6",
       "date_found": "2026-07-16T11:26:37.152206",
@@ -8791,7 +8791,7 @@
       "abstract": "Public procurement regulations aim to ensure the state minimizes contract award prices by specifying the processes to be used in issuing calls for tenders and award of contracts. Cost minimization goals may be complemented by ancillary objectives such as supporting small firms or disadvantaged groups. Recent theory suggests procurement regulations and practices constraining the ability to exercise discretion in awarding contracts may increase average procurement costs. Using detailed data on procurement awards in 33 European countries, we find that restrictions on exercise of discretion are associated with higher average contract prices, and that increases in prices are greater in countries with above average government effectiveness. We also show that realizing price-reducing benefits from exercising greater discretion, where permitted by law, reduces the probability small firms win contracts and continue to do so. Our findings point to a tradeoff between the potential to lower prices by exercising discretion and policies that aim to increase the likelihood SMEs are awarded contracts.",
       "doi": "https://doi.org/10.1016/j.ejpoleco.2024.102525",
       "url": "https://openalex.org/W4392747072",
-      "citation_count": 30,
+      "citation_count": 31,
       "source": "openalex",
       "id": "abf5e9b6d8ffe9b5e5f5a3dad99fccb4",
       "date_found": "2026-10-03T14:27:44.952261",
@@ -10051,7 +10051,7 @@
       "abstract": "Public agencies feel the need to advance sustainability and use procurement as an instrument to do so. Many studies focused on internal forces, explaining the limited success of sustainable public procurement. This study focused on how external forces are able to hold municipalities accountable for sustainable procurement. Three mid-sized Dutch municipalities were investigated through an extensive document study and 34 semi-structured interviews. The results show minor legal pressure to enforce sustainable procurement. National legislation, guidelines and principles are considered non-binding, due to a lack of penalties in the case of non-compliance. Real pressure stems from lobbying by branch organizations and political pressure initiated by citizens. In contrast with the New Public Management principles, municipalities appear to place more emphasis on legal and financial accountability, in contrast to performance accountability. Accountants mainly focus on legitimacy and the finance department only monitors spending within budget. The hybrid organization of the procurement function seems to impede sustainability development. Only the larger projects are subject to sustainability requirements, set by centralized purchasing departments. Smaller projects, responsible for 2/3 of the total spend are managed by decentralized groups, remaining under the radar of sustainability policies.",
       "doi": "https://doi.org/10.3390/su11205696",
       "url": "https://openalex.org/W2980881677",
-      "citation_count": 92,
+      "citation_count": 94,
       "source": "openalex",
       "id": "4a8bfd1d3ffc8106a5d374ce54541f87",
       "date_found": "2026-10-07T17:05:35.324964",
@@ -10079,7 +10079,7 @@
       "abstract": "The benefits of bureaucratic discretion depend on its use for public benefit versus private gain. Using data on Italian firms and procurement officials investigated for corruption, we show that discretionary auctions (awarded on the basis of negotiation rather than open bidding) are linked to corruption only when competition is restricted. Corrupt officials favor these negotiated auctions, though they are used less often in administrations where at least one official is under investigation. This suggests that discretion enhances efficiency but also enables theft, leading monitors to limit discretion in high-corruption settings. Overall, competition helps authorities to harness discretion’s benefits while limiting its abuse.",
       "doi": "https://doi.org/10.1086/732654",
       "url": "https://openalex.org/W4401504146",
-      "citation_count": 46,
+      "citation_count": 47,
       "source": "openalex",
       "id": "941177a4b15225f582c582a99f8d2509",
       "date_found": "2026-10-09T16:42:29.979111",
