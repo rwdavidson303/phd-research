@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-05T18:30:58.088022",
-    "total_articles": 763,
-    "last_search_date": "2026-12-05"
+    "last_updated": "2026-12-06T18:23:26.350290",
+    "total_articles": 764,
+    "last_search_date": "2026-12-06"
   },
   "articles": [
     {
@@ -4760,7 +4760,7 @@
       "abstract": null,
       "doi": "",
       "url": "https://www.semanticscholar.org/paper/ae83fdd4c8184368054c903f7f02ac362506de4e",
-      "citation_count": 6,
+      "citation_count": 7,
       "search_query": "procurement reform federal acquisition",
       "source": "semantic_scholar",
       "date_found": "2026-02-12T07:01:00.569179"
@@ -8035,7 +8035,7 @@
       "abstract": "Previous studies have suggested that public procurement promotes transactional and standardized interfaces between public buyers and suppliers. The use of more interactive and translational interfaces in market dialogues during the pre-tender phase of public procurement has received limited academic interest. Based on a multiple-case study, this paper aims to address this research gap by focusing on public buyer-supplier interfaces and the buyer's and the suppliers' abilities to interact during market dialogues. Thereby, we contribute to the literature on public procurement and supplier management. First, we enrich the interface framework by showing that interaction can be achieved in market dialogues and highlighting that the dialogues do not necessarily feature only one interface but may contain a configuration of interfaces varying by interface type and sequencing. Second, we elaborate on the subdimensions of the public buyer's and the suppliers' relational abilities, which influence the buyer-supplier interfaces obtained through the market dialogue. We offer implications for organizing market dialogues in public procurement.",
       "doi": "https://doi.org/10.1016/j.indmarman.2022.04.004",
       "url": "https://openalex.org/W4224433817",
-      "citation_count": 56,
+      "citation_count": 57,
       "source": "openalex",
       "id": "95a3e9e6c08153032de79084fdd76317",
       "date_found": "2026-08-03T12:49:22.208181",
@@ -10247,7 +10247,7 @@
       "abstract": "This paper examines how government contracting influences corporate environmental policies. Using a new dataset of government contracts, I show that firms supplying government agencies increase emission-source reduction activities when agencies strengthen their preference for ”green” suppliers. Exploiting a public procurement reform in the European Union, I provide supportive evidence of this effect. The impact is stronger for firms facing greater climate policy uncertainty and higher dependence on external financing, consistent with a financial incentive channel in which anticipated contract revenues and stable cash flows stimulate environmental investment. In contrast, I find limited support for alternative mechanisms based on product differentiation, investor or customer catering, or heightened public scrutiny. Overall, the results highlight the role of financial incentives embedded in government green procurement in driving firms’ pollution abatement and environmental innovation.",
       "doi": "https://doi.org/10.1016/j.jbankfin.2026.107821",
       "url": "https://openalex.org/W7214353899",
-      "citation_count": 0,
+      "citation_count": 1,
       "source": "openalex",
       "id": "d11b2d6d8ea292a62d312704342ea170",
       "date_found": "2026-11-04T17:38:55.553060",
@@ -10686,6 +10686,20 @@
       "id": "89cbc9820a94e2f314175b92ed58c860",
       "date_found": "2026-12-05T18:30:42.955807",
       "search_query": "LPTA lowest price technically acceptable outcomes"
+    },
+    {
+      "title": "Agency Financial Report: Fiscal Year 2015",
+      "authors": "",
+      "year": 2015,
+      "journal": "University of North Texas Digital Library (University of North Texas)",
+      "abstract": "This report provides an overview of USAID's performance and financial information for the 2015 fiscal year.",
+      "doi": null,
+      "url": "https://openalex.org/W7209020058",
+      "citation_count": 1,
+      "source": "openalex",
+      "id": "a0276b0d7b22bd82bb76e015e9cc50da",
+      "date_found": "2026-12-06T18:23:16.153065",
+      "search_query": "procurement administrative lead time PALT"
     }
   ]
 }
