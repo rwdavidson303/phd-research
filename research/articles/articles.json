@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T18:23:26.350290",
+    "last_updated": "2026-12-07T23:27:33.891010",
     "total_articles": 764,
-    "last_search_date": "2026-12-06"
+    "last_search_date": "2026-12-07"
   },
   "articles": [
     {
@@ -3360,7 +3360,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.pursup.2013.02.003",
       "url": "https://openalex.org/W2052037619",
-      "citation_count": 287,
+      "citation_count": 288,
       "search_query": "public value theory procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:40.483106"
@@ -4760,7 +4760,7 @@
       "abstract": null,
       "doi": "",
       "url": "https://www.semanticscholar.org/paper/ae83fdd4c8184368054c903f7f02ac362506de4e",
-      "citation_count": 7,
+      "citation_count": 8,
       "search_query": "procurement reform federal acquisition",
       "source": "semantic_scholar",
       "date_found": "2026-02-12T07:01:00.569179"
@@ -8805,7 +8805,7 @@
       "abstract": "Abstract Close ties between government authorities and private firms are often the object of suspicion, but a systematic understanding of when they arise is still missing. This article uses machine learning tools to analyze a large dataset of public contracts from across Europe, in order to identify the conditions under which close connections, defined both in terms of repeated interaction, as well as geographical dispersion, appear. Previous theoretical results suggest that close ties should emerge as an enforcement mechanism in settings characterized by weak outside enforcement, such as those involving corruption. Results from random forest models show support for this hypothesis, along with identifying other structural determinants of the outcome. The most striking finding is that even after accounting for numerous potential confounders, major differences in terms of average diversity levels between countries persist, and these differences map onto an indicator of governance quality and corruption, but not at all on income per capita. These findings point to the centrality of the structure of interactions between private and public actors for understanding governance outcomes.",
       "doi": "https://doi.org/10.1017/bap.2019.1",
       "url": "https://openalex.org/W2944217962",
-      "citation_count": 25,
+      "citation_count": 26,
       "source": "openalex",
       "id": "f93f0cfdcf03ff1cacc1fc7ac1c87d07",
       "date_found": "2026-10-03T14:27:44.952282",
@@ -8931,7 +8931,7 @@
       "abstract": "Purpose The study sets out to demonstrate how a lifecycle perspective on complex, public-sector procurement projects can be used for making qualitative assessments of procurement policy and practice and reveal those procurement capabilities that are most impactful for operating effectively. Design/methodology/approach Agency theory, institutional theory and the lifecycle analysis technique are combined to abductively develop a framework to identify, analyse and compare complex procurement policies and practices in public sector organisations. Defence is the focal case and is compared with cases in the Nuclear, Local Government and Health sectors. Findings The study provides a framework for undertaking a lifecycle analysis to understand the challenges and capabilities of complex, public-sector buyers. Eighteen hierarchically-arranged themes are identified and used in conjunction with agency theory and institutional theory to explain complex procurement policy and practice variation in some of the UK’s highest-profile public buyers. The study findings provide a classification of complex buyers and offer valuable guidance for practitioners and researchers navigating complex procurement contexts. Originality/value The lifecycle approach proposed is a new research tool providing a bespoke application of theory by considering each lifecycle phase as an individual but related element that is governed by unique institutional pressures and principal-agent relationships.",
       "doi": "https://doi.org/10.1108/ijopm-07-2023-0608",
       "url": "https://openalex.org/W4393364887",
-      "citation_count": 29,
+      "citation_count": 30,
       "source": "openalex",
       "id": "cb5de85e409ff87dbfac9ab4447a3d94",
       "date_found": "2026-10-03T14:27:45.828148",
@@ -9505,7 +9505,7 @@
       "abstract": "Article disponible en ligne à l'adresse https://shs.cairn.info/journal-notes",
       "doi": "https://doi.org/10.3917/ncae.022.0001",
       "url": "https://openalex.org/W2096432852",
-      "citation_count": 132,
+      "citation_count": 133,
       "source": "openalex",
       "id": "37dbac4d99809e29fa30c7d5563952e7",
       "date_found": "2026-10-03T14:27:56.956308",
@@ -9869,7 +9869,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.pursup.2009.03.003",
       "url": "https://openalex.org/W2121863915",
-      "citation_count": 114,
+      "citation_count": 115,
       "source": "openalex",
       "id": "4de1d0a9144bd1556f84450a7c1c5a87",
       "date_found": "2026-10-03T14:28:00.347270",
