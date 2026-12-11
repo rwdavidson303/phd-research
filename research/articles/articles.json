@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T00:26:51.273593",
-    "total_articles": 767,
-    "last_search_date": "2026-12-10"
+    "last_updated": "2026-12-11T02:57:33.882640",
+    "total_articles": 768,
+    "last_search_date": "2026-12-11"
   },
   "articles": [
     {
@@ -350,7 +350,7 @@
       "abstract": "Public procurement plays a crucial role in ensuring effective governance and economic growth, encompassing processes through which governmental entities acquire goods, services, and works. Public procurement has a significant impact on the provision of public services and stimulates economic development. In many countries, public procurement represents a notable portion of government expenditure, often accounting for 15-20% of GDP. The dynamics of public procurement directly affect market behavior, set industry standards, and can promote innovation. Establishing a competitive environment is crucial for enhancing transparency and accountability in procurement processes, which ultimately leads to more efficient use of public funds. Moreover, fostering competition can mitigate anti-competitive practices and reduce the risk of corruption, which is often exacerbated by non-transparent procurement systems. This article employs a qualitative analysis, utilizing insights from public choice theory and examining case studies from Estonia, South Korea, and Armenia to explore the interplay between competition levels in public procurement and the prevalence of anti-competitive behavior and corruption. It emphasizes the importance of institutional frameworks that support competition and transparency to combat corruption and improve public procurement efficacy.",
       "doi": "10.46991/bysu.g/2025.16.1.059",
       "url": "https://www.semanticscholar.org/paper/01912a5614bd4e00138c7bed314d7defee0ab11f",
-      "citation_count": 2,
+      "citation_count": 3,
       "search_query": "competition public procurement innovation",
       "source": "semantic_scholar",
       "date_found": "2026-02-10T07:01:49.922874"
@@ -1946,7 +1946,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1007/s10961-019-09716-1",
       "url": "https://openalex.org/W2918014923",
-      "citation_count": 63,
+      "citation_count": 64,
       "search_query": "competition public procurement innovation",
       "source": "openalex",
       "date_found": "2026-02-08T13:18:04.513760"
@@ -2772,7 +2772,7 @@
       "abstract": null,
       "doi": "10.1108/IJPSM-10-2015-0173",
       "url": "https://www.semanticscholar.org/paper/d1913d60fd15326feda06b0cd903e0236731e51a",
-      "citation_count": 54,
+      "citation_count": 55,
       "search_query": "transaction cost economics government contracts",
       "source": "semantic_scholar",
       "date_found": "2026-02-09T07:00:39.380911"
@@ -3360,7 +3360,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.pursup.2013.02.003",
       "url": "https://openalex.org/W2052037619",
-      "citation_count": 289,
+      "citation_count": 291,
       "search_query": "public value theory procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:40.483106"
@@ -3738,7 +3738,7 @@
       "abstract": "A finite number of sellers (n) compete in schedules to supply an elastic demand. The cost of each seller is random, with common and private value components, and the seller receives a private signal about it. A Bayesian supply function equilibrium is characterized: The equilibrium is privately revealing and the incentives to rely on private signals are preserved. Supply functions are steeper with higher correlation among the cost parameters. For high (positive) correlation, supply functions are downward sloping, price is above the Cournot level, and as we approach the common value case, price tends to the collusive level. As correlation becomes maximally negative, we approach the competitive outcome. With positive correlation, private information coupled with strategic behavior induces additional distortionary market power above full information levels. Efficiency can be restored with appropriate subsidy schemes or with a precise enough public signal about the common value component. As the market grows large with the number of sellers, the equilibrium becomes price-taking, bid shading is on the order of 1/n, and the order of magnitude of welfare losses is 1/n2. The results extend to inelastic demand, demand uncertainty, and demand schedule competition. A range of applications in product and financial markets is presented.",
       "doi": "https://doi.org/10.3982/ecta8126",
       "url": "https://openalex.org/W3122505440",
-      "citation_count": 342,
+      "citation_count": 346,
       "search_query": "strategic underbidding government contracts",
       "source": "openalex",
       "date_found": "2026-02-08T13:17:42.437314"
@@ -3962,7 +3962,7 @@
       "abstract": "Policy-makers in the EU have increasingly emphasised the role of public procurement as a policy instrument that can be used to stimulate innovation. This development reflects and responds to a growing concern among EU member states about how to maintain competitive advantage in an economic environment increasingly subject to global competition. To contribute to these emerging policies, this paper develops an innovation theory-based approach regarding public procurement of innovations, by elaborating an institutional focus. In contrast to current institutional approaches in innovation studies, the approach applied here brings in the often neglected endogenous perspective. The empirical studies cited in this paper suggest that the needs of endogenous, or informal, institutions also need to be taken into account in order to understand better the institutional set-up enabling public procurement of innovations.",
       "doi": "https://doi.org/10.3152/030234209x442025",
       "url": "https://openalex.org/W2038051007",
-      "citation_count": 212,
+      "citation_count": 213,
       "search_query": "competition public procurement innovation",
       "source": "openalex",
       "date_found": "2026-02-08T13:18:04.513731"
@@ -6187,7 +6187,7 @@
       "abstract": "Public procurement accounts for a significant proportion of overall demand for goods and services and is increasingly seen as an attractive and feasible instrument for furthering the goals of innovation policy. However, public procurement is already expected to address a wide range of social goals. Much of the current debate about harnessing procurement to promote innovation draws upon a limited set of examples which are not representative of the bulk of public purchasing and tend to downplay diversity in procurement practices and in the types of goods and services procured. They also downplay diversity in the nature of innovations and in the range of ways that procurement can impact upon innovation. A one-size-fits-all model is unlikely to work across all procurement contexts yet all types of public procurement are likely to have impacts upon innovation by shaping the demand environment in which suppliers innovate and compete. We propose a framework and typology based on the nature of the goods and services procured in order to explore the potential impacts upon markets and innovation of each. We conclude that public purchasing should first and foremost remain concerned with proximate public policy goals and that, rather than trying to co-opt public procurement into the innovation policy toolbox, policy-makers should focus on promoting innovation-friendly practices across all types of procurement at all levels of governance. © 2010 Taylor &amp; Francis.",
       "doi": "https://doi.org/10.1080/09654310903343567",
       "url": "https://openalex.org/W2050318169",
-      "citation_count": 636,
+      "citation_count": 637,
       "source": "openalex",
       "id": "8ed4cd13630f3ace46f53fdb1cd889d9",
       "date_found": "2026-06-09T12:30:10.160023",
@@ -8749,7 +8749,7 @@
       "abstract": "Purpose The main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement. Design/methodology/approach The empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study’s findings. Findings Findings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective. Social implications The study provides insights into societal values that can be achieved using AI in public procurement. Originality/value This study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.",
       "doi": "https://doi.org/10.1108/jopp-05-2024-0057",
       "url": "https://openalex.org/W4406778396",
-      "citation_count": 60,
+      "citation_count": 61,
       "source": "openalex",
       "id": "2f090db79bdc77933acef1474b789925",
       "date_found": "2026-10-03T14:27:43.364126",
@@ -8805,7 +8805,7 @@
       "abstract": "Abstract Close ties between government authorities and private firms are often the object of suspicion, but a systematic understanding of when they arise is still missing. This article uses machine learning tools to analyze a large dataset of public contracts from across Europe, in order to identify the conditions under which close connections, defined both in terms of repeated interaction, as well as geographical dispersion, appear. Previous theoretical results suggest that close ties should emerge as an enforcement mechanism in settings characterized by weak outside enforcement, such as those involving corruption. Results from random forest models show support for this hypothesis, along with identifying other structural determinants of the outcome. The most striking finding is that even after accounting for numerous potential confounders, major differences in terms of average diversity levels between countries persist, and these differences map onto an indicator of governance quality and corruption, but not at all on income per capita. These findings point to the centrality of the structure of interactions between private and public actors for understanding governance outcomes.",
       "doi": "https://doi.org/10.1017/bap.2019.1",
       "url": "https://openalex.org/W2944217962",
-      "citation_count": 26,
+      "citation_count": 28,
       "source": "openalex",
       "id": "f93f0cfdcf03ff1cacc1fc7ac1c87d07",
       "date_found": "2026-10-03T14:27:44.952282",
@@ -8959,7 +8959,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.jebo.2012.03.002",
       "url": "https://openalex.org/W2889654768",
-      "citation_count": 127,
+      "citation_count": 128,
       "source": "openalex",
       "id": "7f0b6cd6abe17061506136fcafe7ea21",
       "date_found": "2026-10-03T14:27:47.870365",
@@ -9407,7 +9407,7 @@
       "abstract": "ABSTRACT Circular Procurement (CP) integrates Circular Economy ( CE ) principles into purchasing decisions to close material loops and retain value across product life cycles. Yet, its adoption remains limited due to persistent barriers within procurement processes. This study investigates where these barriers emerge across procurement phases and how firms develop capabilities to overcome them. Drawing on Dynamic Capabilities (DCs) theory and the microfoundational perspective, we conduct a multiple‐case study of nine Italian manufacturing firms recognized for leadership in CP. Our analysis identifies five key DCs–demand intelligence, market intelligence, strategic design, reconfiguring supplier selection, reconfiguring contracts–each underpinned by distinct microfoundations at individual, process, and structural levels. Building on these insights, this study offers a process‐based framework linking CP barriers to DCs and microfoundations addressing them. The findings aim to advance theoretical understanding of capability building for CP and offer practical guidance for managers seeking to embed circularity into purchasing routines.",
       "doi": "https://doi.org/10.1002/bse.70506",
       "url": "https://openalex.org/W7117111465",
-      "citation_count": 7,
+      "citation_count": 8,
       "source": "openalex",
       "id": "f14b77dccbc6063c662bfcacb8f49755",
       "date_found": "2026-10-03T14:27:55.297024",
@@ -9505,7 +9505,7 @@
       "abstract": "Article disponible en ligne à l'adresse https://shs.cairn.info/journal-notes",
       "doi": "https://doi.org/10.3917/ncae.022.0001",
       "url": "https://openalex.org/W2096432852",
-      "citation_count": 134,
+      "citation_count": 136,
       "source": "openalex",
       "id": "37dbac4d99809e29fa30c7d5563952e7",
       "date_found": "2026-10-03T14:27:56.956308",
@@ -9687,7 +9687,7 @@
       "abstract": "Corruption is thought to affect developed economies to a greater degree than developing countries. However, given our limited capacity to detect corruption, it may simply be harder to detect it in countries with stronger institutions. This article sets out to address this measurement challenge and to offer a tailored approach to one particular type of corruption: high-level corruption in government contracting. We describe a recently developed method to score procurement contracts for corruption risk. Then, using micro-level data from Hungary and the Czech Republic we analyze how corruption can distort public procurement markets, mapped as networks of buyers and suppliers. Proxying for corruption using a composite index of red flags derived from contract awards, we find that public sector buyers with high corruption risk have sparser network neighborhoods, meaning that they contract with fewer suppliers than expected. We interpret our results as evidence that corruption in procurement markets is fundamentally about the exclusion of non-favored firms. Political change has a significant effect on corrupt relationships: High corruption risk buyers with sparse neighborhoods rewire their contracting relationships roughly 20–40% more extensively than other buyers across years with government turnover. The article demonstrates how the political organization of corruption distorts market competition in OECD countries.",
       "doi": "https://doi.org/10.17645/pag.v8i2.2707",
       "url": "https://openalex.org/W3029877649",
-      "citation_count": 68,
+      "citation_count": 69,
       "source": "openalex",
       "id": "6296e4711b187b8b5e86d4bf786e14be",
       "date_found": "2026-10-03T14:27:57.806997",
@@ -10107,7 +10107,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.pursup.2018.06.003",
       "url": "https://openalex.org/W2840608266",
-      "citation_count": 80,
+      "citation_count": 81,
       "source": "openalex",
       "id": "99a2f5e9648832fa750431f655b18057",
       "date_found": "2026-10-16T14:24:04.365852",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 150,
+      "citation_count": 153,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10471,7 +10471,7 @@
       "abstract": "It is widely agreed that rules governing public procurement should be designed to achieve value for money. However, in the public works sector, ‘… the good being procured is usually complex and hard to be exactly specified ex ante, … [and] alterations to the original project might be needed after the contract is awarded. This may result in considerable discrepancies between the lowest winning bid and the actual costs that are incurred by the buyer’ (Bajari et al., 2006). There is now a wide body of literature focusing on cost escalation during the execution of contracts and their estimates reveal that it can be often quite large. This article is aimed at offering an empirical test of the determinants of adaptation costs in the public works procurement. Using a detailed data set on Italian public works contracts, we run an empirical analysis, grounded on the main conclusions reached in the literature, to test for the main drivers of adaptation costs.",
       "doi": "https://doi.org/10.1080/00036846.2011.556589",
       "url": "https://openalex.org/W2168729351",
-      "citation_count": 46,
+      "citation_count": 47,
       "source": "openalex",
       "id": "f46e7492fb6c58725248c1e23b680880",
       "date_found": "2026-11-19T18:44:11.999028",
@@ -10569,7 +10569,7 @@
       "abstract": "Using private contractors through procurement is common in most public sector areas. Despite the benefits of procurement, officials are sometimes tempted to circumvent procurement regulations. The aim of this article is to examine the strategies used by local governmental decisionmakers to bypass procurement regulations and to analyze the rationality underlying these officials' actions. Interviews, court documents, municipal documents, and newspaper articles describing the actions of Swedish municipal officials concerning special transport service (STS) procurements were collected and analyzed. In a case in which rural municipalities lost regular taxi services after STS procurement, we demonstrate how decisions were driven by pressure from the public and local interest groups, making municipal officials deviate from procurement regulations in striving to secure the existence of regular taxi services. One outcome was that local businesses were given preferential treatment, violating regulations and reducing economic efficiency.",
       "doi": "https://doi.org/10.1111/j.1748-5991.2011.01110.x",
       "url": "https://openalex.org/W1592123292",
-      "citation_count": 23,
+      "citation_count": 25,
       "source": "openalex",
       "id": "a7a2c9b534df18aa4aedfb3d7f00065e",
       "date_found": "2026-11-25T19:39:52.709148",
@@ -10742,6 +10742,20 @@
       "id": "ab2ec982ce1344d2299ab2075e866170",
       "date_found": "2026-12-08T21:38:31.680335",
       "search_query": "strategic underbidding government contracts"
+    },
+    {
+      "title": "Why, did I lose? Debriefing quality and its effects on justice, protests, and sales loss attributions",
+      "authors": "Timothy G. Hawkins; Mike Wittmann; Michael Gravier; Suman Niranjan; William A. Muir",
+      "year": 2023,
+      "journal": "Journal of Purchasing and Supply Management",
+      "abstract": "",
+      "doi": "https://doi.org/10.1016/j.pursup.2023.100819",
+      "url": "https://openalex.org/W4319348965",
+      "citation_count": 9,
+      "source": "openalex",
+      "id": "d755a9bfb6bf8bc898c6ce82afd38753",
+      "date_found": "2026-12-11T02:57:21.861623",
+      "search_query": "GAO bid protest outcomes"
     }
   ]
 }
