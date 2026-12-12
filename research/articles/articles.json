@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11T02:57:33.882640",
+    "last_updated": "2026-12-12T02:57:38.104648",
     "total_articles": 768,
-    "last_search_date": "2026-12-11"
+    "last_search_date": "2026-12-12"
   },
   "articles": [
     {
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 153,
+      "citation_count": 161,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10303,7 +10303,7 @@
       "abstract": "Acquisition plays a vital role in national defense of the United States. But, defense acquisition can be quite difficult, and few would argue that current acquisition processes perform in an optimal manner. The magnitude of change mandated by FASA and DAWIA, along with changes mandated from within DoD, is such that “business as usual ” no longer represents a viable alternative for acquisition management. The military procurement process in general requires reengineering, and the research described in this paper focuses upon the Request for Proposal (RFP) subprocess in particular. The use and utility of a knowledge-based system to support process redesign are demonstrated, and insight is provided into the potential of AI-based technologies to dramatically improve military procurement. The results provide the basis for a number of conclusions that are important for the acquisition professional, and establish an agenda for future research. Acquisition plays a vital role in national defense of the United States. The armed forces depend on the acquisition of high-quality and reliable weapon systems, equipment, support, and services for their defense missions, in peacetime as well as during periods of international tension and conflict. But getting what is needed can be quite difficult. Because many of these systems are exceedingly sophisticated, complex, and expensive, their procurement is complicated and involved. Further, those whose job it is to acquire systems and services work in an environment of arcane laws, regulations, policies, and procedures, for which a considerable investment in education 87 and training is required. And, this legal and regulatory environment is constantly changing, which requires vigilant attention and incessant retraining of acquisition professionals so that their knowledge remains current. Moreover, few would argue that current acquisition processes perform in an optimal manner. Rather, the costs required to staff and manage defense procurement consume a substantial portion of acquisition funding, and procurement administrative lead time (PALT) represents a major factor in weapon system planning and logistics. Indeed, legislation such as the",
       "doi": null,
       "url": "https://openalex.org/W330052539",
-      "citation_count": 10,
+      "citation_count": 11,
       "source": "openalex",
       "id": "139a53be432aff45a181bb2ee709b8d0",
       "date_found": "2026-11-11T17:33:10.056483",
@@ -10723,7 +10723,7 @@
       "abstract": "",
       "doi": null,
       "url": "https://openalex.org/W2185722598",
-      "citation_count": 8,
+      "citation_count": 10,
       "source": "openalex",
       "id": "582a6e75f492ed07a80219792b78db35",
       "date_found": "2026-12-08T21:38:20.429510",
