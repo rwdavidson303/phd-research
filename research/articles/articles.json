@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T01:27:57.986157",
-    "total_articles": 775,
-    "last_search_date": "2026-12-14"
+    "last_updated": "2026-12-15T07:11:17.678606",
+    "total_articles": 777,
+    "last_search_date": "2026-12-15"
   },
   "articles": [
     {
@@ -9659,7 +9659,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.seps.2020.100899",
       "url": "https://openalex.org/W3036202022",
-      "citation_count": 32,
+      "citation_count": 33,
       "source": "openalex",
       "id": "516e6b42400151993f4936fdb1c7b441",
       "date_found": "2026-10-03T14:27:57.806978",
@@ -10079,7 +10079,7 @@
       "abstract": "The benefits of bureaucratic discretion depend on its use for public benefit versus private gain. Using data on Italian firms and procurement officials investigated for corruption, we show that discretionary auctions (awarded on the basis of negotiation rather than open bidding) are linked to corruption only when competition is restricted. Corrupt officials favor these negotiated auctions, though they are used less often in administrations where at least one official is under investigation. This suggests that discretion enhances efficiency but also enables theft, leading monitors to limit discretion in high-corruption settings. Overall, competition helps authorities to harness discretion’s benefits while limiting its abuse.",
       "doi": "https://doi.org/10.1086/732654",
       "url": "https://openalex.org/W4401504146",
-      "citation_count": 47,
+      "citation_count": 49,
       "source": "openalex",
       "id": "941177a4b15225f582c582a99f8d2509",
       "date_found": "2026-10-09T16:42:29.979111",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 162,
+      "citation_count": 163,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10854,6 +10854,34 @@
       "id": "cc7f7e1d36b2a694a9628f2e6f6cb3bc",
       "date_found": "2026-12-13T01:39:58.678619",
       "search_query": "procurement oversight review boards delay"
+    },
+    {
+      "title": "The Bid Challenge Procedures under the WTO Government Procurement Agreement: A Critical Study of the Hong Kong Experience",
+      "authors": "Henry S. Gao",
+      "year": 2007,
+      "journal": "Singapore Management University Institutional Knowledge (InK) (Singapore Management University)",
+      "abstract": "As one of the original contracting parties to the Government Procurement Agreement (GPA) since the Tokyo Round, Hong Kong also participated actively in the negotiations to improve the GPA during the Uruguay Round and joined the new GPA shortly after it entered into force in 1996. In order to ensure effective enforcement of the obligations, the new GPA explicitly requires Members to establish a challenge procedure and this has been praised as “arguably the most innovative aspect” of the GPA.1 As explained by Arrowsmith: “[i]n providing for a detailed system of supplier remedies the GPA marks a departure from the approach of most other WTO agreements. In general, these do not require affected private parties to be given a right to enforce WTO rules, but rely mainly on inter-governmental enforcement. Private challenge procedures are required under some of these provisions, but *P.P.L.R. 212 none go as far as the GPA. In particular, their procedural requirements and obligations on remedies are not as detailed or stringent as those of the GPA and they generally give greater deference to states' own national traditions of review in the particular area concerned.”2 While there has been an extensive literature on the challenge procedure of the GPA in general,3 as well as excellent country studies on the operation of the national challenge procedures of several key GPA Members,4 no such study has been conducted for Hong Kong yet. In the view of the author, even though Hong Kong has a relatively small procurement market, it combines the features of a clean and effective government and a highly internationalised procurement market, and thus makes an interesting subject of study. In this article, the author examines the efforts made by the Hong Kong Government to implement its obligation under the GPA to provide challenge procedures. The article starts by reviewing Hong Kong's participation in the government procurement agreements under the GATT and WTO, and then sets out the general background to the Review Body for Bid Challenges of Hong Kong. In the next section, the article discusses in detail the bid challenge procedures and how such procedural rules have been applied and elaborated through the cases that came before the Review Body. The article concludes by noting that the bid challenge system in Hong Kong generally conforms to its GPA obligations.",
+      "doi": null,
+      "url": "https://openalex.org/W2117112870",
+      "citation_count": 5,
+      "source": "openalex",
+      "id": "353d4472f2fe6e0421a3d25cee4d17d2",
+      "date_found": "2026-12-15T07:11:04.529405",
+      "search_query": "bid protest government procurement delay"
+    },
+    {
+      "title": "Government contracts and labor investment efficiency",
+      "authors": "Pedro Monteiro; Masim Suleymanov",
+      "year": 2025,
+      "journal": "Journal of Corporate Finance",
+      "abstract": "This study investigates the impact of government contracts on labor investment efficiency in U.S. public firms between 2001 and 2019. We find that firms awarded with government contracts exhibit improved labor investment efficiency, characterized by reduced abnormal labor hiring, evident in both overinvestment and underinvestment issues. Government contracts are particularly beneficial for financially constrained firms, enhancing their ability to manage labor resources effectively. Additionally, the regulatory framework associated with government contracts reduces labor overinvestment, although it may exacerbate underinvestment where labor rights are weak. The political sensitivity of contractors also improves labor investment efficiency. However, this effect diminishes with contractors' increased bargaining power . Contrary to expectations, political connections and lobbying activities do not significantly alter the impact of government contracts on labor investment efficiency. This study highlights the nuanced role of government contracts in shaping labor investment practices and unravels the underlying mechanisms driving these outcomes, thus contributing to the literature on government contracts, corporate finance, and labor rights.",
+      "doi": "https://doi.org/10.1016/j.jcorpfin.2025.102771",
+      "url": "https://openalex.org/W4408140080",
+      "citation_count": 21,
+      "source": "openalex",
+      "id": "46cafe15afa9aa3f3793802f8429b891",
+      "date_found": "2026-12-15T07:11:13.485888",
+      "search_query": "post-award cost growth government contracts"
     }
   ]
 }
