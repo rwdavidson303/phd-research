@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T07:11:17.678606",
+    "last_updated": "2026-12-16T04:36:06.388613",
     "total_articles": 777,
-    "last_search_date": "2026-12-15"
+    "last_search_date": "2026-12-16"
   },
   "articles": [
     {
@@ -5655,7 +5655,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.enpol.2020.111768",
       "url": "https://openalex.org/W3053287863",
-      "citation_count": 37,
+      "citation_count": 38,
       "source": "openalex",
       "id": "480a57a9a980020cc48c2a310133edbd",
       "date_found": "2026-03-11T10:30:00.942433",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 163,
+      "citation_count": 165,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
