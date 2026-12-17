@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T19:43:33.652103",
+    "last_updated": "2026-12-17T16:09:27.953855",
     "total_articles": 777,
-    "last_search_date": "2026-12-16"
+    "last_search_date": "2026-12-17"
   },
   "articles": [
     {
@@ -1946,7 +1946,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1007/s10961-019-09716-1",
       "url": "https://openalex.org/W2918014923",
-      "citation_count": 64,
+      "citation_count": 65,
       "search_query": "competition public procurement innovation",
       "source": "openalex",
       "date_found": "2026-02-08T13:18:04.513760"
@@ -8035,7 +8035,7 @@
       "abstract": "Previous studies have suggested that public procurement promotes transactional and standardized interfaces between public buyers and suppliers. The use of more interactive and translational interfaces in market dialogues during the pre-tender phase of public procurement has received limited academic interest. Based on a multiple-case study, this paper aims to address this research gap by focusing on public buyer-supplier interfaces and the buyer's and the suppliers' abilities to interact during market dialogues. Thereby, we contribute to the literature on public procurement and supplier management. First, we enrich the interface framework by showing that interaction can be achieved in market dialogues and highlighting that the dialogues do not necessarily feature only one interface but may contain a configuration of interfaces varying by interface type and sequencing. Second, we elaborate on the subdimensions of the public buyer's and the suppliers' relational abilities, which influence the buyer-supplier interfaces obtained through the market dialogue. We offer implications for organizing market dialogues in public procurement.",
       "doi": "https://doi.org/10.1016/j.indmarman.2022.04.004",
       "url": "https://openalex.org/W4224433817",
-      "citation_count": 57,
+      "citation_count": 58,
       "source": "openalex",
       "id": "95a3e9e6c08153032de79084fdd76317",
       "date_found": "2026-08-03T12:49:22.208181",
@@ -9505,7 +9505,7 @@
       "abstract": "Article disponible en ligne à l'adresse https://shs.cairn.info/journal-notes",
       "doi": "https://doi.org/10.3917/ncae.022.0001",
       "url": "https://openalex.org/W2096432852",
-      "citation_count": 150,
+      "citation_count": 151,
       "source": "openalex",
       "id": "37dbac4d99809e29fa30c7d5563952e7",
       "date_found": "2026-10-03T14:27:56.956308",
@@ -9981,7 +9981,7 @@
       "abstract": "Abstract Public procurement accounts for a very large share of most economies worldwide. This conceptual article argues that the key to achieving more innovations when pursuing public procurement is to describe problems to be solved or functions to be fulfilled (functional procurement) instead of describing the products to be bought (product procurement). Contracting authorities need to identify the problems that policy should address. The new products (innovations) solving the problems are to be designed by the potential innovators/suppliers, not by public procurers. Hence, the societal needs and problems must be translated and transformed into functional requirements. Functional procurement is allowed in European regulations, and therefore, there are no legal obstacles to use it for innovation policy purposes. Furthermore, it leads to increased competition not only among potential suppliers of similar products, but also among different products that solve the same problem.",
       "doi": "https://doi.org/10.1093/scipol/scaa046",
       "url": "https://openalex.org/W3047236217",
-      "citation_count": 91,
+      "citation_count": 92,
       "source": "openalex",
       "id": "95699c991b8e911438a4a23645dfcd2d",
       "date_found": "2026-10-05T18:57:27.658322",
@@ -10051,7 +10051,7 @@
       "abstract": "Public agencies feel the need to advance sustainability and use procurement as an instrument to do so. Many studies focused on internal forces, explaining the limited success of sustainable public procurement. This study focused on how external forces are able to hold municipalities accountable for sustainable procurement. Three mid-sized Dutch municipalities were investigated through an extensive document study and 34 semi-structured interviews. The results show minor legal pressure to enforce sustainable procurement. National legislation, guidelines and principles are considered non-binding, due to a lack of penalties in the case of non-compliance. Real pressure stems from lobbying by branch organizations and political pressure initiated by citizens. In contrast with the New Public Management principles, municipalities appear to place more emphasis on legal and financial accountability, in contrast to performance accountability. Accountants mainly focus on legitimacy and the finance department only monitors spending within budget. The hybrid organization of the procurement function seems to impede sustainability development. Only the larger projects are subject to sustainability requirements, set by centralized purchasing departments. Smaller projects, responsible for 2/3 of the total spend are managed by decentralized groups, remaining under the radar of sustainability policies.",
       "doi": "https://doi.org/10.3390/su11205696",
       "url": "https://openalex.org/W2980881677",
-      "citation_count": 96,
+      "citation_count": 97,
       "source": "openalex",
       "id": "4a8bfd1d3ffc8106a5d374ce54541f87",
       "date_found": "2026-10-07T17:05:35.324964",
@@ -10121,7 +10121,7 @@
       "abstract": "This paper examines the role of theory in public procurement research. Theoretical rigour is integral to management science, yet little is known on the extent and form of theory in public procurement. With the field starting to mature, addressing this issue is timely. From conducting a systematic literature review we find that 29 percent of articles are theoretically grounded, with the incidence of theory having increased in recent years. Economic, sociological, psychological, and management theories are all in evidence, but micro-economic theories predominate. Our findings also show that survey reporting and case studies account for almost half of all studies; procurement research is focused on organizational-level aspects more than regulatory-policy issues or public buyers; and studies to date have largely emanated from the North American and European regions. The contribution of this paper lies in clarifying the theoretical underpinnings of public procurement. Out of this we highlight the need for greater theoretical rigour, point to the under-use and even absence of theories that could have high validity and utility, and suggest a narrowing of research foci.",
       "doi": "https://doi.org/10.1108/jopp-14-02-2014-b001",
       "url": "https://openalex.org/W11305446",
-      "citation_count": 186,
+      "citation_count": 187,
       "source": "openalex",
       "id": "02c82293bac6c331cef2c5f0742a137c",
       "date_found": "2026-10-20T14:33:44.690625",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 165,
+      "citation_count": 166,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
