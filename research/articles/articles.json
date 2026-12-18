@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-17T16:09:27.953855",
-    "total_articles": 777,
-    "last_search_date": "2026-12-17"
+    "last_updated": "2026-12-18T15:59:31.073258",
+    "total_articles": 779,
+    "last_search_date": "2026-12-18"
   },
   "articles": [
     {
@@ -3360,7 +3360,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.pursup.2013.02.003",
       "url": "https://openalex.org/W2052037619",
-      "citation_count": 315,
+      "citation_count": 316,
       "search_query": "public value theory procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:40.483106"
@@ -4760,7 +4760,7 @@
       "abstract": null,
       "doi": "",
       "url": "https://www.semanticscholar.org/paper/ae83fdd4c8184368054c903f7f02ac362506de4e",
-      "citation_count": 8,
+      "citation_count": 9,
       "search_query": "procurement reform federal acquisition",
       "source": "semantic_scholar",
       "date_found": "2026-02-12T07:01:00.569179"
@@ -8231,7 +8231,7 @@
       "abstract": "ABSTRACT We examine how open procurement data affect the competitiveness of award procedures and the execution of government contracts. The European Union recently made its historical procurement notices available for bulk download in a cohesive and user‐friendly database. Comparing government contracts above and below EU procurement size thresholds, we find that, after the open data initiative, procurement officials are more likely to award treated contracts through open bidding. In cross‐sectional analyses, we document variation in the open bidding effect consistent with two underlying mechanisms: (1) increased scrutiny by NGOs and investigative journalists and (2) learning by national procurement regulators. However, treated contracts are also more likely to experience costly modifications because the shift to open bidding introduces rigidity that limits officials’ discretion in selecting suppliers based on private information. Overall, our evidence indicates that open procurement data promote competitive bidding but lead to contracts with weaker execution performance. These inferences also hold in an alternative open data setting.",
       "doi": "https://doi.org/10.1111/1475-679x.12479",
       "url": "https://openalex.org/W4362555485",
-      "citation_count": 96,
+      "citation_count": 97,
       "source": "openalex",
       "id": "a41c3f18db831da4264f37109db12d5b",
       "date_found": "2026-08-19T10:18:25.362152",
@@ -9687,7 +9687,7 @@
       "abstract": "Corruption is thought to affect developed economies to a greater degree than developing countries. However, given our limited capacity to detect corruption, it may simply be harder to detect it in countries with stronger institutions. This article sets out to address this measurement challenge and to offer a tailored approach to one particular type of corruption: high-level corruption in government contracting. We describe a recently developed method to score procurement contracts for corruption risk. Then, using micro-level data from Hungary and the Czech Republic we analyze how corruption can distort public procurement markets, mapped as networks of buyers and suppliers. Proxying for corruption using a composite index of red flags derived from contract awards, we find that public sector buyers with high corruption risk have sparser network neighborhoods, meaning that they contract with fewer suppliers than expected. We interpret our results as evidence that corruption in procurement markets is fundamentally about the exclusion of non-favored firms. Political change has a significant effect on corrupt relationships: High corruption risk buyers with sparse neighborhoods rewire their contracting relationships roughly 20–40% more extensively than other buyers across years with government turnover. The article demonstrates how the political organization of corruption distorts market competition in OECD countries.",
       "doi": "https://doi.org/10.17645/pag.v8i2.2707",
       "url": "https://openalex.org/W3029877649",
-      "citation_count": 70,
+      "citation_count": 71,
       "source": "openalex",
       "id": "6296e4711b187b8b5e86d4bf786e14be",
       "date_found": "2026-10-03T14:27:57.806997",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 166,
+      "citation_count": 168,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10882,6 +10882,34 @@
       "id": "46cafe15afa9aa3f3793802f8429b891",
       "date_found": "2026-12-15T07:11:13.485888",
       "search_query": "post-award cost growth government contracts"
+    },
+    {
+      "title": "Public Procurement and Value for Money in Nigeria",
+      "authors": "Martin C. Emenyonu",
+      "year": 2026,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "abstract": "Nigeria's federal procurement runs on the Public Procurement Act 2007, administered by the Bureau of Public Procurement, and since 2023 it has been revised through higher approval thresholds, a standstill period, central review of contract variations, a debarment policy, and electronic platforms. This paper combines a synthesis of secondary evidence with an analytical model and a cross-country test to ask whether those rules deliver value for money. It reads the Act, official statements, Auditor-General findings as reported, BudgIT assessments, open contracting data, procurement rules in Ghana, Kenya, Rwanda, and South Africa, the United States federal and New York City systems, and international studies of bidding, discretion, and corruption risk. Audit reports record large payments for work not executed, yet none of the sources measures price against an independent benchmark, the federal open contracting registry records no bidders, and the Bureau's savings figures do not disclose their method. A model of the choice of Direct Selection, the method without competition, predicts that its use falls with administrative impartiality and with portfolio size and rises as oversight weakens. In World Bank contract records for 21 Western and Central African borrowers, covering 49,050 contracts since fiscal year 2020, the share awarded by Direct Selection shows no association with impartial administration (0.19 percentage points per point, 95 percent interval -2.19 to 2.57) but falls by 3.04 points per log unit of portfolio size; Nigeria's share, 9.15 percent, is among the lowest and close to its fitted value. These are associations, not causal estimates. The paper sets out options, each with documented trade-offs, on publishing award and variation data, threshold design, payment scheduling, and independent measurement. Publication No.: NYCAR-TTR-2026-RP125. NYCAR Doctoral Review, The Thinkers Review. Keywords: public procurement; value for money; Nigeria; Bureau of Public Procurement; open contracting; competitive bidding; corruption risk indicators",
+      "doi": "https://doi.org/10.5281/zenodo.25317397",
+      "url": "https://openalex.org/W7252669686",
+      "citation_count": 0,
+      "source": "openalex",
+      "id": "b20317fe971d7beb5a57051c9d9ba9b0",
+      "date_found": "2026-12-18T15:59:17.836235",
+      "search_query": "value for money public procurement"
+    },
+    {
+      "title": "The Transaction Cost Economics Project",
+      "authors": "Oliver E. Williamson",
+      "year": 2013,
+      "journal": "MONTENEGRIN JOURNAL OF ECONOMICS",
+      "abstract": "My discussion of the Transaction Cost Economics Project is in three parts. Section 1 addresses the question, what is Transaction Cost Economics (TCE)? Section 2 deals with How did I get involved? Section 3 looks to the future.",
+      "doi": null,
+      "url": "https://openalex.org/W1810540142",
+      "citation_count": 27,
+      "source": "openalex",
+      "id": "f53114966123319798961a76eb1b3693",
+      "date_found": "2026-12-18T15:59:18.633082",
+      "search_query": "transaction cost economics government contracts"
     }
   ]
 }
