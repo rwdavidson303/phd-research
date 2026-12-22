@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21T19:36:52.425061",
+    "last_updated": "2026-12-22T17:19:12.638923",
     "total_articles": 779,
-    "last_search_date": "2026-12-21"
+    "last_search_date": "2026-12-22"
   },
   "articles": [
     {
@@ -6187,7 +6187,7 @@
       "abstract": "Public procurement accounts for a significant proportion of overall demand for goods and services and is increasingly seen as an attractive and feasible instrument for furthering the goals of innovation policy. However, public procurement is already expected to address a wide range of social goals. Much of the current debate about harnessing procurement to promote innovation draws upon a limited set of examples which are not representative of the bulk of public purchasing and tend to downplay diversity in procurement practices and in the types of goods and services procured. They also downplay diversity in the nature of innovations and in the range of ways that procurement can impact upon innovation. A one-size-fits-all model is unlikely to work across all procurement contexts yet all types of public procurement are likely to have impacts upon innovation by shaping the demand environment in which suppliers innovate and compete. We propose a framework and typology based on the nature of the goods and services procured in order to explore the potential impacts upon markets and innovation of each. We conclude that public purchasing should first and foremost remain concerned with proximate public policy goals and that, rather than trying to co-opt public procurement into the innovation policy toolbox, policy-makers should focus on promoting innovation-friendly practices across all types of procurement at all levels of governance. © 2010 Taylor &amp; Francis.",
       "doi": "https://doi.org/10.1080/09654310903343567",
       "url": "https://openalex.org/W2050318169",
-      "citation_count": 645,
+      "citation_count": 646,
       "source": "openalex",
       "id": "8ed4cd13630f3ace46f53fdb1cd889d9",
       "date_found": "2026-06-09T12:30:10.160023",
@@ -8273,7 +8273,7 @@
       "abstract": "The most prevalent use of the dispute review board (DRB) process in the United States to date is the central artery/tunnel project located in Boston. A DRB is a three-member panel jointly chosen by the contractor and owner that is present throughout the course of the contract, and whose responsibility it is to hear disputes contemporaneously with their occurrence. This paper reviews the efficacy of the DRB on the central artery/tunnel project answering such questions as to whether or not (1) there was any discernable bid savings between DRB and non-DRB contracts; (2) the DRB was successful in resolving all disputes prior to contract completion; (3) were there any barriers to the DRB’s effectiveness, concerning bid savings; and (4) the DRB reduced the costs of resolving disputes. The questions are timely and important in an industry that looks for new ways to reduce construction costs and values timely prevention and resolution to disputes.",
       "doi": "https://doi.org/10.1061/(asce)1943-4162(2009)1:1(18)",
       "url": "https://openalex.org/W2097763287",
-      "citation_count": 35,
+      "citation_count": 36,
       "source": "openalex",
       "id": "905ba3c8d0fc5297a80841c202e0750d",
       "date_found": "2026-08-20T10:19:54.802396",
@@ -9687,7 +9687,7 @@
       "abstract": "Corruption is thought to affect developed economies to a greater degree than developing countries. However, given our limited capacity to detect corruption, it may simply be harder to detect it in countries with stronger institutions. This article sets out to address this measurement challenge and to offer a tailored approach to one particular type of corruption: high-level corruption in government contracting. We describe a recently developed method to score procurement contracts for corruption risk. Then, using micro-level data from Hungary and the Czech Republic we analyze how corruption can distort public procurement markets, mapped as networks of buyers and suppliers. Proxying for corruption using a composite index of red flags derived from contract awards, we find that public sector buyers with high corruption risk have sparser network neighborhoods, meaning that they contract with fewer suppliers than expected. We interpret our results as evidence that corruption in procurement markets is fundamentally about the exclusion of non-favored firms. Political change has a significant effect on corrupt relationships: High corruption risk buyers with sparse neighborhoods rewire their contracting relationships roughly 20–40% more extensively than other buyers across years with government turnover. The article demonstrates how the political organization of corruption distorts market competition in OECD countries.",
       "doi": "https://doi.org/10.17645/pag.v8i2.2707",
       "url": "https://openalex.org/W3029877649",
-      "citation_count": 72,
+      "citation_count": 73,
       "source": "openalex",
       "id": "6296e4711b187b8b5e86d4bf786e14be",
       "date_found": "2026-10-03T14:27:57.806997",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 180,
+      "citation_count": 181,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
