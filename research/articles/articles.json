@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-22T17:19:12.638923",
+    "last_updated": "2026-12-23T16:57:00.274637",
     "total_articles": 779,
-    "last_search_date": "2026-12-22"
+    "last_search_date": "2026-12-23"
   },
   "articles": [
     {
@@ -3402,7 +3402,7 @@
       "abstract": "The author analyzes the costs and benefits of bid protests, with a focus on protests filed at the Government Accountability Office (GAO). The author explains that the costs are often overstated, in that GAO’s reporting methodology leads observers to overstate the number of protests and the frequency of successful protests. The author also reports on research regarding what happens after GAO sustains protests, and indicates that firms that successfully protest to GAO generally do not obtain the contract that was the subject of the protest. The article also explains that the “automatic stay” of procurements triggered by a protest to GAO rarely stays in place for the maximum allowable time. The author also addresses the benefits of protests, such as the increase in transparency and accountability that they bring.",
       "doi": null,
       "url": "https://openalex.org/W1486304326",
-      "citation_count": 27,
+      "citation_count": 28,
       "search_query": "procurement protest accountability",
       "source": "openalex",
       "date_found": "2026-02-08T13:17:11.276825"
@@ -6187,7 +6187,7 @@
       "abstract": "Public procurement accounts for a significant proportion of overall demand for goods and services and is increasingly seen as an attractive and feasible instrument for furthering the goals of innovation policy. However, public procurement is already expected to address a wide range of social goals. Much of the current debate about harnessing procurement to promote innovation draws upon a limited set of examples which are not representative of the bulk of public purchasing and tend to downplay diversity in procurement practices and in the types of goods and services procured. They also downplay diversity in the nature of innovations and in the range of ways that procurement can impact upon innovation. A one-size-fits-all model is unlikely to work across all procurement contexts yet all types of public procurement are likely to have impacts upon innovation by shaping the demand environment in which suppliers innovate and compete. We propose a framework and typology based on the nature of the goods and services procured in order to explore the potential impacts upon markets and innovation of each. We conclude that public purchasing should first and foremost remain concerned with proximate public policy goals and that, rather than trying to co-opt public procurement into the innovation policy toolbox, policy-makers should focus on promoting innovation-friendly practices across all types of procurement at all levels of governance. © 2010 Taylor &amp; Francis.",
       "doi": "https://doi.org/10.1080/09654310903343567",
       "url": "https://openalex.org/W2050318169",
-      "citation_count": 646,
+      "citation_count": 647,
       "source": "openalex",
       "id": "8ed4cd13630f3ace46f53fdb1cd889d9",
       "date_found": "2026-06-09T12:30:10.160023",
@@ -6285,7 +6285,7 @@
       "abstract": "Abstract This paper investigates the consequences of bureaucratic discretion in public procurement. I exploit a Hungarian policy reform, which allows a “high-discretion” procedure below a certain contract value. At the threshold, I document large discontinuities both in procurement outcomes and in the density of contract values, which indicates that buyers manipulate contract values to avoid auctions. I combine the reform and a structural model to find that discretion increases prices and results in the selection of less productive contractors. I also show that high discretion benefits firms with connections to the party of the central government. I use the structural model to document that public buyers are willing to sacrifice more contract value to increase their discretion if more connected firms are operating in the market. I also use the model to simulate the effects of counterfactual procurement thresholds on different procurement outcomes.",
       "doi": "https://doi.org/10.1093/jeea/jvad017",
       "url": "https://openalex.org/W4323349433",
-      "citation_count": 115,
+      "citation_count": 116,
       "source": "openalex",
       "id": "8f8f28c462f436e1061cadfd105f4022",
       "date_found": "2026-06-09T12:30:12.293528",
@@ -8931,7 +8931,7 @@
       "abstract": "Purpose The study sets out to demonstrate how a lifecycle perspective on complex, public-sector procurement projects can be used for making qualitative assessments of procurement policy and practice and reveal those procurement capabilities that are most impactful for operating effectively. Design/methodology/approach Agency theory, institutional theory and the lifecycle analysis technique are combined to abductively develop a framework to identify, analyse and compare complex procurement policies and practices in public sector organisations. Defence is the focal case and is compared with cases in the Nuclear, Local Government and Health sectors. Findings The study provides a framework for undertaking a lifecycle analysis to understand the challenges and capabilities of complex, public-sector buyers. Eighteen hierarchically-arranged themes are identified and used in conjunction with agency theory and institutional theory to explain complex procurement policy and practice variation in some of the UK’s highest-profile public buyers. The study findings provide a classification of complex buyers and offer valuable guidance for practitioners and researchers navigating complex procurement contexts. Originality/value The lifecycle approach proposed is a new research tool providing a bespoke application of theory by considering each lifecycle phase as an individual but related element that is governed by unique institutional pressures and principal-agent relationships.",
       "doi": "https://doi.org/10.1108/ijopm-07-2023-0608",
       "url": "https://openalex.org/W4393364887",
-      "citation_count": 30,
+      "citation_count": 31,
       "source": "openalex",
       "id": "cb5de85e409ff87dbfac9ab4447a3d94",
       "date_found": "2026-10-03T14:27:45.828148",
@@ -10709,7 +10709,7 @@
       "abstract": "Public procurement has remained a topic of interest especially in the developing countries. In many instances, public procurement functions have been characterized by issues of transparency and accountability. E-procurement is one of the emerging trends in procurement. It uses computer technologies and the internet to conduct procurement operations. This study aimed at examining the relationship between e-procurement and procurement performance of County Governments in Kenya. Data was collected in Kericho County. This study adopted a correlational research design. The sample frame was purposively selected to constitute 120 employees working in procurement, finance and accounts and IT departments of Kericho County using stratified random sampling. Data was collected by use of structured questionnaires. Both descriptive analysis as well as inferential analysis (correlation analysis) was used. The results revealed that e-procurement is positively related with performance of supply chain function of County Governments in Kenya. The study therefore recommends that the Government come up with policies on adoption of e-procurement practices and provide critical resources and leadership in adoption of e-procurement.",
       "doi": null,
       "url": "https://openalex.org/W2554096903",
-      "citation_count": 61,
+      "citation_count": 62,
       "source": "openalex",
       "id": "297362107e9a9068ce0079b0d222e87c",
       "date_found": "2026-12-08T21:38:18.769307",
