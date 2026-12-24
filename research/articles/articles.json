@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23T16:57:00.274637",
-    "total_articles": 779,
-    "last_search_date": "2026-12-23"
+    "last_updated": "2026-12-24T16:55:40.936065",
+    "total_articles": 780,
+    "last_search_date": "2026-12-24"
   },
   "articles": [
     {
@@ -1400,7 +1400,7 @@
       "abstract": "We analyze the problem of a buyer who purchases a long-term project from one of several suppliers. A changing state of the world influences the costs of the suppliers. We distinguish between complete contracts conditioning on all future realizations of the state of the world and incomplete contracts renegotiated whenever the state of the world changes. We provide conditions such that incomplete contracting does not pose a problem. If the changing state of the world is publicly observable and the buyer cannot switch between suppliers during the lifetime of the project, the buyer achieves the same surplus irrespective of whether contracts are complete or incomplete. An English auction followed by renegotiation whenever the state of the world changes is optimal. To identify conditions when buyers should consider drafting complete contracts, we extend the analysis by considering private information about the changing state of the world and supplier switching. In both cases, incomplete contracting poses a problem. In a survey of procurement consultants, we confirm that publicly observable states of the world via price indexes play an important role in procurement. Moreover, the consultants confirm that supplier switching is infrequent in procurement practice. Thus, incomplete contracting is less of a problem in a considerable share of procurement projects. However, complete contracts are useful and could be used more often. This paper was accepted by Yan Chen, behavioral economics and decision analysis.",
       "doi": "https://doi.org/10.1287/mnsc.2021.4123",
       "url": "https://openalex.org/W3211994589",
-      "citation_count": 9,
+      "citation_count": 11,
       "search_query": "contract incompleteness procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:56.981706"
@@ -1904,7 +1904,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1007/s10610-019-09416-4",
       "url": "https://openalex.org/W2948221424",
-      "citation_count": 175,
+      "citation_count": 176,
       "search_query": "incumbent advantage procurement tender steering",
       "source": "openalex",
       "date_found": "2026-02-08T13:17:36.500519"
@@ -6187,7 +6187,7 @@
       "abstract": "Public procurement accounts for a significant proportion of overall demand for goods and services and is increasingly seen as an attractive and feasible instrument for furthering the goals of innovation policy. However, public procurement is already expected to address a wide range of social goals. Much of the current debate about harnessing procurement to promote innovation draws upon a limited set of examples which are not representative of the bulk of public purchasing and tend to downplay diversity in procurement practices and in the types of goods and services procured. They also downplay diversity in the nature of innovations and in the range of ways that procurement can impact upon innovation. A one-size-fits-all model is unlikely to work across all procurement contexts yet all types of public procurement are likely to have impacts upon innovation by shaping the demand environment in which suppliers innovate and compete. We propose a framework and typology based on the nature of the goods and services procured in order to explore the potential impacts upon markets and innovation of each. We conclude that public purchasing should first and foremost remain concerned with proximate public policy goals and that, rather than trying to co-opt public procurement into the innovation policy toolbox, policy-makers should focus on promoting innovation-friendly practices across all types of procurement at all levels of governance. © 2010 Taylor &amp; Francis.",
       "doi": "https://doi.org/10.1080/09654310903343567",
       "url": "https://openalex.org/W2050318169",
-      "citation_count": 647,
+      "citation_count": 648,
       "source": "openalex",
       "id": "8ed4cd13630f3ace46f53fdb1cd889d9",
       "date_found": "2026-06-09T12:30:10.160023",
@@ -8595,7 +8595,7 @@
       "abstract": "We examine a new dataset of public procurement laws, practice, and outcomes in 187 countries. We measure regulation as restrictions on the discretion of the procuring entities. We find that laws and practice are highly correlated with each other across countries, and better practice is correlated with better outcomes, but laws themselves are not correlated with outcomes. A closer look shows that stricter laws correlate with improved outcomes, but only in countries with low public sector capacity. We present a model of procurement in which both regulatory rules and public sector capacity determine procurement outcomes. In the model, regulation is effective in countries with low public sector capacity, but not in countries with high capacity because it inhibits the socially optimal exercise of discretion to exclude low quality bidders. (JEL D73, H11, H57, K12, K42, O17)",
       "doi": "https://doi.org/10.1257/aer.20200738",
       "url": "https://openalex.org/W3147101487",
-      "citation_count": 368,
+      "citation_count": 369,
       "source": "openalex",
       "id": "e7576091666160054c23715d8d4fa74b",
       "date_found": "2026-09-25T14:51:15.670303",
@@ -8749,7 +8749,7 @@
       "abstract": "Purpose The main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement. Design/methodology/approach The empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study’s findings. Findings Findings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective. Social implications The study provides insights into societal values that can be achieved using AI in public procurement. Originality/value This study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.",
       "doi": "https://doi.org/10.1108/jopp-05-2024-0057",
       "url": "https://openalex.org/W4406778396",
-      "citation_count": 63,
+      "citation_count": 64,
       "source": "openalex",
       "id": "2f090db79bdc77933acef1474b789925",
       "date_found": "2026-10-03T14:27:43.364126",
@@ -8833,7 +8833,7 @@
       "abstract": "This article links Ukraine’s response to Russia’s unprovoked invasion in February 2022 to institutional reforms in the decade before the current war. After the Revolution of Dignity in 2014, Ukrainian civil society, business, and government jointly established an institutional framework to monitor public procurement. The problem of devising institutions to monitor behavior on an ongoing basis is not generally solved through constitutional reforms and revolutions. Public procurement reforms contributed to a culture of coproduction of monitoring that has persisted even when pressure was exerted on open government after Russia’s full-scale invasion. The reforms implemented after the Revolution of Dignity created a robust institutional framework to scale up institutions to monitor public procurement during Ukraine’s ongoing reconstruction effort.",
       "doi": "https://doi.org/10.1332/25156918y2024d000000005",
       "url": "https://openalex.org/W4391617940",
-      "citation_count": 24,
+      "citation_count": 25,
       "source": "openalex",
       "id": "204a1e25e39f5ec1cf9ba9da5f3d4a6d",
       "date_found": "2026-10-03T14:27:44.952301",
@@ -9169,7 +9169,7 @@
       "abstract": "According to a World Bank Systematic Country Diagnostic of Iraq made in 2017, Iraqis feel discontented with the basic service they receive.1 Although conflict is not the sole reason behind the deterioration of service providing in Iraq, it may be considered as the main catalyst. The deadly on-going protests that commenced in 2019 shed light on the need for reform to increase public confidence in the government that is responsible for delivering services to the citizens.2 More than 500 Iraqi people have lost their life due to violent protests aimed at overthrowing the government in order to improve basic standard of living through improving the basic service providing and ending corruption.3 The Iraqi Government has spent around $213 billion in public expenditure in the period 2003-20124, however the Iraqi citizen has not seen improvement in service delivery. According to Transparency International latest Corruption Perceptions Index which ranks countries according to their corruption rate, out of 179 countries, Iraq is ranked 160 most corrupt country globally.7 This ranking is not a coincidence but is endorsed by the lack of accountability for the public procurement process. Restoring Public Confidence in Iraqi Procurement Process: Steps and Lessons Learned In order to improve the complications associated with public procurement and civil unrest in Iraq, it is important to assess the success of public procurement in other countries and examine the steps taken by those countries that attributed to the success. 18 In the United Kingdom for example, the government took steps to increase the value of public procurement expenditure through an official government review.19 In Iraq, there is no statistical framework whereby studies and reviews could be gathered in order to produce an official report for public procurement .However, internationally recognized frameworks have been placed to act as a best practice and guides for governments to",
       "doi": "https://doi.org/10.21552/epppl/2021/3/14",
       "url": "https://openalex.org/W3199957123",
-      "citation_count": 0,
+      "citation_count": 1,
       "source": "openalex",
       "id": "2d7fcee26dfa99cb7d4b787a911b335f",
       "date_found": "2026-10-03T14:27:51.276309",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 181,
+      "citation_count": 185,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -10910,6 +10910,20 @@
       "id": "f53114966123319798961a76eb1b3693",
       "date_found": "2026-12-18T15:59:18.633082",
       "search_query": "transaction cost economics government contracts"
+    },
+    {
+      "title": "Nuts and Bolts of State Procurement Contract Appeals, Protests and Objections",
+      "authors": "Andy Marker",
+      "year": 2009,
+      "journal": "ThinkTech (Texas Tech University)",
+      "abstract": "This article examines the legal framework governing state procurement contract appeals, protests, and objections, with a focus on how disappointed bidders can challenge government purchasing decisions. It explains the procedural mechanisms available at the administrative level, including standing requirements, filing deadlines, and the scope of agency review. Marker analyzes common grounds for protests, such as bid irregularities, evaluation errors, and violations of procurement statutes or rules. The article also addresses the limited role of judicial review and the deference courts typically afford to procurement authorities. Overall, the piece provides practical guidance for practitioners navigating the technical and often unforgiving process of state procurement disputes.",
+      "doi": null,
+      "url": "https://openalex.org/W7128571331",
+      "citation_count": 0,
+      "source": "openalex",
+      "id": "ccbbafc901d46994dd6eb19c28588eae",
+      "date_found": "2026-12-24T16:55:24.876791",
+      "search_query": "bid protest government procurement delay"
     }
   ]
 }
