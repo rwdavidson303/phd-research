@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T16:56:42.756817",
+    "last_updated": "2026-12-26T15:58:09.177925",
     "total_articles": 780,
-    "last_search_date": "2026-12-25"
+    "last_search_date": "2026-12-26"
   },
   "articles": [
     {
@@ -910,7 +910,7 @@
       "abstract": "The method by which government and public institutions make acquisitions lays the groundwork for development of rural district councils by enabling critical investments in terms of physical infrastructure and institutional capacity building. The purpose of this study was to establish the relationship between procurement objectives, procurement process, procurement management, and value for money on Zimbabwe’s Rural District Councils (RDCs). The study was guided by the Practice Based View and the Supply Chain Practice Perspective. A structured, closed-ended, self-administered Google form questionnaire was used to collect responses from 30 out of 60 randomly chosen RDCs in Zimbabwe. 207 useful responses were obtained from 264 supervisory staff and procurement officials. The procurement process, procurement objectives, and procurement management were found to positively influence value for money. The results also indicate that procurement objectives positively influenced the procurement process, while the procurement process was found to have a positive effect on procurement management. This study provides fresh insights and validates existing knowledge on the procurement process, procurement objectives, procurement management, and value for money in the RDCs. As this study demonstrates how procurement practices have a direct impact on value for money, it advances our understanding of public procurement and value for money in developing countries like Zimbabwe. Moreover, the study findings support both the Practice Based View and the Supply Chain Practice Perspective in that the results show that procurement practices when effectively managed and aligned with the objectives of the organization, they contribute to achieving value for money in procurement. outcomes.",
       "doi": "https://doi.org/10.1080/23311886.2023.2244746",
       "url": "https://openalex.org/W4385954316",
-      "citation_count": 32,
+      "citation_count": 33,
       "search_query": "value for money public procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:46.692458"
@@ -3612,7 +3612,7 @@
       "abstract": null,
       "doi": "",
       "url": "https://www.semanticscholar.org/paper/d9941176a150b9f0c5c40f4f824849609eecb080",
-      "citation_count": 12,
+      "citation_count": 13,
       "search_query": "government procurement modernization",
       "source": "semantic_scholar",
       "date_found": "2026-02-08T13:17:29.387881"
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 186,
+      "citation_count": 187,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
