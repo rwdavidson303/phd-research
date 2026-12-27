@@ -6,7 +6,7 @@ weight: 6
 
 ## Article Database
 
-**780 total articles** in the database | Last updated: December 26, 2026
+**780 total articles** in the database | Last updated: December 27, 2026
 
 Articles are discovered automatically each day through searches of OpenAlex. Click any title to read the original article.
 
@@ -47,9 +47,9 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 27 | [Public Procurement and Value for Money in Nigeria](https://doi.org/10.5281/zenodo.25317397) | Martin C. Emenyonu | 2026 | Zenodo (CERN European Organiza... | 0 |
 | 28 | [Assessing the value of artificial intelligence (AI) in governmental pu...](https://doi.org/10.1108/jopp-05-2024-0057) | Per M. Andersson; Katarina Arbin; Christ... | 2025 | Journal of Public Procurement | 64 |
 | 29 | [How government procurement shapes corporate climate disclosures, commi...](https://doi.org/10.1007/s11142-024-09866-0) | Omri Even-Tov; Guoman She; Lynn Linghuan... | 2025 | Review of Accounting Studies | 26 |
-| 30 | [Government contracts and labor investment efficiency](https://doi.org/10.1016/j.jcorpfin.2025.102771) | Pedro Monteiro; Masim Suleymanov | 2025 | Journal of Corporate Finance | 21 |
-| 31 | [High earnings through firm influence: the role of hierarchical structu...](https://doi.org/10.1140/epjds/s13688-025-00543-z) | Niclas Frederic Sturm; Cristián Candia; ... | 2025 | EPJ Data Science | 18 |
-| 32 | [Effect of Yishenqinglihuoxue formula in the treatment of patients with...](https://doi.org/10.1016/j.ctmp.2025.200239) | Xiaorong Wu; Wei Sun; Lei Xing; Jing Zha... | 2025 | Clinical Traditional Medicine ... | 18 |
+| 30 | [Effect of Yishenqinglihuoxue formula in the treatment of patients with...](https://doi.org/10.1016/j.ctmp.2025.200239) | Xiaorong Wu; Wei Sun; Lei Xing; Jing Zha... | 2025 | Clinical Traditional Medicine ... | 21 |
+| 31 | [Government contracts and labor investment efficiency](https://doi.org/10.1016/j.jcorpfin.2025.102771) | Pedro Monteiro; Masim Suleymanov | 2025 | Journal of Corporate Finance | 21 |
+| 32 | [High earnings through firm influence: the role of hierarchical structu...](https://doi.org/10.1140/epjds/s13688-025-00543-z) | Niclas Frederic Sturm; Cristián Candia; ... | 2025 | EPJ Data Science | 18 |
 | 33 | [Ownership Concentration and Strategic Supply Reduction](https://doi.org/10.1257/aer.20162018) | Ulrich Doraszelski; Katja Seim; Michael ... | 2025 | American Economic Review | 16 |
 | 34 | [Transforming Procurement: The Dynamic Capabilities and Microfoundation...](https://doi.org/10.1002/bse.70506) | Francesco Cafforio; Ilaria Giannoccaro | 2025 | Business Strategy and the Envi... | 8 |
 | 35 | [The impact of the centralized volume-based procurement policy on Chine...](https://doi.org/10.1371/journal.pone.0315811) | Fangjun Qiu; Shouming Chen; Yujia Li; Xi... | 2025 | PLoS ONE | 7 |
@@ -106,7 +106,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 86 | [Discretion and public procurement outcomes in Europe*](https://doi.org/10.1016/j.ejpoleco.2024.102525) | Bernard M. Hoekman; Bedri Kamil Onur Taş | 2024 | European Journal of Political ... | 31 |
 | 87 | [A lifecycle analysis of complex public procurement: an agency-institut...](https://doi.org/10.1108/ijopm-07-2023-0608) | Rick Forster; Andrew Charles Lyons; Nige... | 2024 | International Journal of Opera... | 31 |
 | 88 | [The roles and dynamics of transition intermediaries in enabling sustai...](https://doi.org/10.1007/s10460-024-10562-7) | Daniel Gaitán‐Cremaschi; Diego Valbuena;... | 2024 | Agriculture and Human Values | 28 |
-| 89 | [The political economy of public procurement in Ukraine](https://doi.org/10.1332/25156918y2024d000000005) | Jennifer Brick Murtazashvili; Tymofiy My... | 2024 | Journal of Public Finance and ... | 25 |
+| 89 | [The political economy of public procurement in Ukraine](https://doi.org/10.1332/25156918y2024d000000005) | Jennifer Brick Murtazashvili; Tymofiy My... | 2024 | Journal of Public Finance and ... | 26 |
 | 90 | [Exploring value creation from an ecosystem perspective: A critical exa...](https://doi.org/10.1080/09540962.2024.2355995) | Michael J. Roy; Anna Spiesova; Maeve Cur... | 2024 | Public Money & Management | 16 |
 | 91 | [Impact of National Centralized Drug Procurement policy on chemical pha...](https://doi.org/10.3389/fpubh.2024.1402581) | Jiaming Li; Xinyue Zhang; Rui Wang; Keya... | 2024 | Frontiers in Public Health | 15 |
 | 92 | [Incumbent responses to anticipated discontinuous regulatory change: Th...](https://doi.org/10.1016/j.jclepro.2024.144109) | Maximilian Hettler; Lorenz Graf‐Vlachy | 2024 | Journal of Cleaner Production | 10 |
@@ -218,7 +218,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 198 | [Assessing sustainability opportunities for circular business models](https://doi.org/10.1002/bse.2964) | Elizaveta Averina; Johan Frishammar; Vin... | 2021 | Business Strategy and the Envi... | 62 |
 | 199 | [An extended behavior model for explaining the willingness to pay to re...](https://doi.org/10.1016/j.jclepro.2021.128134) | Mercedes Sánchez; Ferdaous Zouaghi; Fern... | 2021 | Journal of Cleaner Production | 61 |
 | 200 | [The ‘context’ of transport project cost performance: Insights from con...](https://doi.org/10.1016/j.retrec.2021.101062) | Peter E.D. Love; Lavagnon A. Ika | 2021 | Research in Transportation Eco... | 49 |
-| 201 | [Toward environmental innovation in the cement industry: A multiple-cas...](https://doi.org/10.1016/j.jclepro.2021.127981) | Elina Maritta Karttunen; Evgeniya Tsytsy... | 2021 | Journal of Cleaner Production | 42 |
+| 201 | [Toward environmental innovation in the cement industry: A multiple-cas...](https://doi.org/10.1016/j.jclepro.2021.127981) | Elina Maritta Karttunen; Evgeniya Tsytsy... | 2021 | Journal of Cleaner Production | 43 |
 | 202 | [Off-Patent Biologicals and Biosimilars Tendering in Europe—A Proposal ...](https://doi.org/10.3390/ph14060499) | Liese Barbier; Steven Simoens; Caroline ... | 2021 | Pharmaceuticals | 32 |
 | 203 | [Tender process and value for money in Tanzania public procurement](https://doi.org/10.1504/ijleg.2021.116218) | Mordecai C. Matto; Magdy El-Sayed Ahmed;... | 2021 | International Journal of Logis... | 23 |
 | 204 | [Political Donations, Public Procurement and Government Efficiency](https://doi.org/10.1016/j.worlddev.2021.105666) | Kristof De Witte; Benny Geys; Vítězslav ... | 2021 | Duo Research Archive (Universi... | 20 |
@@ -241,7 +241,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 221 | [Phase 1 System Requirements Specification (SyRS) CALACT ITS4US Deploym...](https://openalex.org/W7233692901) | Thomas Craig; Vyki Englert; Weston Shipp... | 2021 | ROSA P | 0 |
 | 222 | [A SARS-CoV-2 protein interaction map reveals targets for drug repurpos...](https://doi.org/10.1038/s41586-020-2286-9) | David E. Gordon; Gwendolyn Μ. Jang; Mehd... | 2020 | Nature | 4,856 |
 | 223 | [A strategic framework for artificial intelligence in marketing](https://doi.org/10.1007/s11747-020-00749-9) | Ming‐Hui Huang; Roland T. Rust | 2020 | Journal of the Academy of Mark... | 1,934 |
-| 224 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 372 |
+| 224 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 373 |
 | 225 | [Impacts of a national lockdown on smallholder farmers’ income and food...](https://doi.org/10.1016/j.worlddev.2020.105069) | Francisco Ceballos; Samyuktha Kannan; Be... | 2020 | World Development | 265 |
 | 226 | [Famotidine Use Is Associated With Improved Clinical Outcomes in Hospit...](https://doi.org/10.1053/j.gastro.2020.05.053) | Daniel E. Freedberg; Joseph Conigliaro; ... | 2020 | Gastroenterology | 261 |
 | 227 | [Government Procurement and Changes in Firm Transparency](https://doi.org/10.2308/tar-2018-0343) | Delphine Samuels | 2020 | The Accounting Review | 197 |

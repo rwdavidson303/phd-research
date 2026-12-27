@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-26T15:58:09.177925",
+    "last_updated": "2026-12-27T16:44:16.063748",
     "total_articles": 780,
-    "last_search_date": "2026-12-26"
+    "last_search_date": "2026-12-27"
   },
   "articles": [
     {
@@ -8595,7 +8595,7 @@
       "abstract": "We examine a new dataset of public procurement laws, practice, and outcomes in 187 countries. We measure regulation as restrictions on the discretion of the procuring entities. We find that laws and practice are highly correlated with each other across countries, and better practice is correlated with better outcomes, but laws themselves are not correlated with outcomes. A closer look shows that stricter laws correlate with improved outcomes, but only in countries with low public sector capacity. We present a model of procurement in which both regulatory rules and public sector capacity determine procurement outcomes. In the model, regulation is effective in countries with low public sector capacity, but not in countries with high capacity because it inhibits the socially optimal exercise of discretion to exclude low quality bidders. (JEL D73, H11, H57, K12, K42, O17)",
       "doi": "https://doi.org/10.1257/aer.20200738",
       "url": "https://openalex.org/W3147101487",
-      "citation_count": 372,
+      "citation_count": 373,
       "source": "openalex",
       "id": "e7576091666160054c23715d8d4fa74b",
       "date_found": "2026-09-25T14:51:15.670303",
@@ -8833,7 +8833,7 @@
       "abstract": "This article links Ukraine’s response to Russia’s unprovoked invasion in February 2022 to institutional reforms in the decade before the current war. After the Revolution of Dignity in 2014, Ukrainian civil society, business, and government jointly established an institutional framework to monitor public procurement. The problem of devising institutions to monitor behavior on an ongoing basis is not generally solved through constitutional reforms and revolutions. Public procurement reforms contributed to a culture of coproduction of monitoring that has persisted even when pressure was exerted on open government after Russia’s full-scale invasion. The reforms implemented after the Revolution of Dignity created a robust institutional framework to scale up institutions to monitor public procurement during Ukraine’s ongoing reconstruction effort.",
       "doi": "https://doi.org/10.1332/25156918y2024d000000005",
       "url": "https://openalex.org/W4391617940",
-      "citation_count": 25,
+      "citation_count": 26,
       "source": "openalex",
       "id": "204a1e25e39f5ec1cf9ba9da5f3d4a6d",
       "date_found": "2026-10-03T14:27:44.952301",
@@ -10597,7 +10597,7 @@
       "abstract": "In this study, we explore the drivers of and barriers to environmental innovation for new entrants and incumbents in the cement industry. The cement industry produces large amounts of carbon dioxide (CO2) emissions every year, and therefore, implementing environmental innovations in the industry is important. The study was conducted as a multiple-case study of seven companies; four are new entrants, and three are incumbents in the cement industry. We found that incumbents implement environmental process innovations, as these firms are driven by cost-efficiency incentives to serve price-sensitive customers that prioritize standard products with competitive prices. Incumbents’ efforts in environmental product innovations are hindered by economic feasibility and constraints of production facilities especially when compared to ordinary Portland cement (OPC) production. In turn, new entrants implement environmental product innovations, as these firms are driven by internal values and a mission involving environmentally friendly products. To attain better environmental performance, new entrants create environmental product innovations for niche markets and applications. New policies that stimulate customer demand for new entrants and incumbents could accelerate the change to lower emissions in cement production.",
       "doi": "https://doi.org/10.1016/j.jclepro.2021.127981",
       "url": "https://openalex.org/W3177394308",
-      "citation_count": 42,
+      "citation_count": 43,
       "source": "openalex",
       "id": "12f5bcf0348f0924a0f95c5f2e89f759",
       "date_found": "2026-11-27T19:15:38.637380",
@@ -10639,7 +10639,7 @@
       "abstract": "Background Chronic kidney disease (CKD) has become a global public health issue. It is crucial to actively treat or delay the progression of CKD to the end-stage renal disease (ESRD). The traditional Chinese medicine (TCM) pathogenesis of CKD is “kidney deficiency with accumulation of dampness heat and blood stasis”, and the basic methods for treating CKD include tonifying kidneys, clearing dampness, harmonizing meridians and eliminating turbidity. Objective To retrospectively study the effect of Yishenqinglihuoxue formula in the treatment of patients with stage 5 CKD using propensity score matching (PSM). Methods Clinical data of 278 patients with stage 5 CKD treated at the Affiliated Hospital of Nanjing University of Chinese Medicine and Nanjing Gaochun People's Hospital from September 2014 to September 2024 were retrospectively analyzed. Patients were divided into two groups based on treatment received: the TCM group ( n = 74) received conventional comprehensive treatments (blood pressure control, acidosis correction, anemia management, etc.) plus oral administration of the Yishenqinglihuoxue formula; the control group ( n = 204) received only conventional comprehensive treatments. To address potential baseline imbalances, propensity score matching (PSM) was performed using covariates including age, gender, baseline estimated glomerular filtration rate (eGFR), hemoglobin (Hb), neutrophil-to-lymphocyte ratio (NLR), albumin, and calcium levels. After 12 months of treatment, 43 patients who had not initiated dialysis were successfully matched (1:1) from each group for outcome comparison. Blood routine indicators, renal function indicators, and other biochemical indicators were observed and compared between the matched groups after 12 months of treatment. Results During 12 months of treatment, 3 patients in the TCM group and 44 patients in the control group started to undergo dialysis ( P < 0.01). Forty three patients who did not undergo dialysis after 12 months of treatment were selected respectively from each of the TCM group and control group using PSM method. Compared with those before treatment (0 month), the decreases in glomerular filtration rate (GFR) and hemoglobin (Hb) in the TCM group were significantly lower than those in the control group after 12 months of treatment ( P < 0.001); the increases in blood urea nitrogen (BUN), creatinine(Cr) and phosphorus (P) in the TCM group were significantly lower than those in the control group ( P < 0.001), the increase in the neutrophil/lymphocyte ratio (NLR) and the decrease in calcium (Ca) in the TCM group were lower than those in the control group ( P < 0.05). Conclusion This retrospective clinical study preliminarily confirms the effectiveness of Yishenqinglihuoxue formula in the treatment of patients with stage 5 CKD. Yishenqinglihuoxue formula can significantly enhance the renal function, and improve anemia, inflammation, calcium and phosphorus metabolism in patients, thereby delaying disease progression and improving the qualities of life of the patients.",
       "doi": "https://doi.org/10.1016/j.ctmp.2025.200239",
       "url": "https://openalex.org/W4413323929",
-      "citation_count": 18,
+      "citation_count": 21,
       "source": "openalex",
       "id": "c6e1a9fd2fcb54094a1566c642f8291a",
       "date_found": "2026-11-29T18:23:21.178625",
