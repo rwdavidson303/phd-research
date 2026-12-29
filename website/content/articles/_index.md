@@ -6,7 +6,7 @@ weight: 6
 
 ## Article Database
 
-**791 total articles** in the database | Last updated: December 28, 2026
+**791 total articles** in the database | Last updated: December 29, 2026
 
 Articles are discovered automatically each day through searches of OpenAlex. Click any title to read the original article.
 
@@ -47,7 +47,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 27 | [Public Procurement and Value for Money in Nigeria](https://doi.org/10.5281/zenodo.25317397) | Martin C. Emenyonu | 2026 | Zenodo (CERN European Organiza... | 0 |
 | 28 | [A Legal Review of the Implementation of Government Goods and Services ...](https://doi.org/10.5281/zenodo.25513877) | Feby Sri Audina; Onny Medaline | 2026 | International Journal of Socie... | 0 |
 | 29 | [Public Administration Digitalisation and Microenterprise Productivity ...](https://doi.org/10.5089/9798229040952.001) | Somnath Sharma; Kenichi Ueda | 2026 | IMF Working Paper | 0 |
-| 30 | [Assessing the value of artificial intelligence (AI) in governmental pu...](https://doi.org/10.1108/jopp-05-2024-0057) | Per M. Andersson; Katarina Arbin; Christ... | 2025 | Journal of Public Procurement | 64 |
+| 30 | [Assessing the value of artificial intelligence (AI) in governmental pu...](https://doi.org/10.1108/jopp-05-2024-0057) | Per M. Andersson; Katarina Arbin; Christ... | 2025 | Journal of Public Procurement | 65 |
 | 31 | [Mitigating risks in public procurement](https://doi.org/10.1108/jopp-07-2024-0074) | Stella Paraskeva; Giannis Τ. Tsoulfas | 2025 | Journal of Public Procurement | 31 |
 | 32 | [How government procurement shapes corporate climate disclosures, commi...](https://doi.org/10.1007/s11142-024-09866-0) | Omri Even-Tov; Guoman She; Lynn Linghuan... | 2025 | Review of Accounting Studies | 26 |
 | 33 | [Effect of Yishenqinglihuoxue formula in the treatment of patients with...](https://doi.org/10.1016/j.ctmp.2025.200239) | Xiaorong Wu; Wei Sun; Lei Xing; Jing Zha... | 2025 | Clinical Traditional Medicine ... | 21 |
@@ -249,7 +249,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 229 | [Essays on Networks in Auctions](https://openalex.org/W3166280771) | Robert Press | 2021 | SHAREOK (University of Oklahom... | 0 |
 | 230 | [A SARS-CoV-2 protein interaction map reveals targets for drug repurpos...](https://doi.org/10.1038/s41586-020-2286-9) | David E. Gordon; Gwendolyn Μ. Jang; Mehd... | 2020 | Nature | 4,856 |
 | 231 | [A strategic framework for artificial intelligence in marketing](https://doi.org/10.1007/s11747-020-00749-9) | Ming‐Hui Huang; Roland T. Rust | 2020 | Journal of the Academy of Mark... | 1,934 |
-| 232 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 375 |
+| 232 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 377 |
 | 233 | [Impacts of a national lockdown on smallholder farmers’ income and food...](https://doi.org/10.1016/j.worlddev.2020.105069) | Francisco Ceballos; Samyuktha Kannan; Be... | 2020 | World Development | 265 |
 | 234 | [Famotidine Use Is Associated With Improved Clinical Outcomes in Hospit...](https://doi.org/10.1053/j.gastro.2020.05.053) | Daniel E. Freedberg; Joseph Conigliaro; ... | 2020 | Gastroenterology | 261 |
 | 235 | [Government Procurement and Changes in Firm Transparency](https://doi.org/10.2308/tar-2018-0343) | Delphine Samuels | 2020 | The Accounting Review | 197 |
@@ -418,7 +418,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 398 | [Proceedings of the 3rd Biennial Conference of the Society for Implemen...](https://doi.org/10.1186/s13012-016-0428-0) | Cara C. Lewis; Doyanne Darnell; Suzanne ... | 2016 | Implementation Science | 41 |
 | 399 | [OPTIMAL COST OVERRUNS: PROCUREMENT AUCTIONS WITH RENEGOTIATION](https://doi.org/10.2139/ssrn.2770417) | Fabian Herweg; Marco A. Schwarz | 2016 | International Economic Review | 35 |
 | 400 | [Mitigating Mistrust? Participation and Expertise in Hydraulic Fracturi...](https://doi.org/10.1111/ropr.12201) | Kate J. Neville; Erika Weinthal | 2016 | Review of Policy Research | 33 |
-| 401 | [Firms Political Connections and Winning Government Contracts](https://doi.org/10.5539/ijef.v8n2p19) | Saidatou Dicko | 2016 | International Journal of Econo... | 27 |
+| 401 | [Firms Political Connections and Winning Government Contracts](https://doi.org/10.5539/ijef.v8n2p19) | Saidatou Dicko | 2016 | International Journal of Econo... | 28 |
 | 402 | [Construction insolvency in Australia: reining in the beast](https://doi.org/10.5130/ajceb.v16i3.5113) | Jeremy Coggins; Bianca Teng; Raufdeen Ra... | 2016 | Construction Economics and Bui... | 25 |
 | 403 | [Measures of Ensuring Value for Money in Public Procurement: A Case of ...](https://openalex.org/W2296882793) | Evelyn Nsiah Asare; Kwadwo Boateng Premp... | 2016 |  | 24 |
 | 404 | [Nigeria’s Public Procurement Law- Puissant Issues and Projected Amendm...](https://openalex.org/W2462959145) | Samuel Olusola Olatunji; Timothy O. Olaw... | 2016 | Research Output (Edinburgh Nap... | 20 |

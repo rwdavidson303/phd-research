@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T20:28:05.470082",
+    "last_updated": "2026-12-29T17:38:20.537351",
     "total_articles": 791,
-    "last_search_date": "2026-12-28"
+    "last_search_date": "2026-12-29"
   },
   "articles": [
     {
@@ -8595,7 +8595,7 @@
       "abstract": "We examine a new dataset of public procurement laws, practice, and outcomes in 187 countries. We measure regulation as restrictions on the discretion of the procuring entities. We find that laws and practice are highly correlated with each other across countries, and better practice is correlated with better outcomes, but laws themselves are not correlated with outcomes. A closer look shows that stricter laws correlate with improved outcomes, but only in countries with low public sector capacity. We present a model of procurement in which both regulatory rules and public sector capacity determine procurement outcomes. In the model, regulation is effective in countries with low public sector capacity, but not in countries with high capacity because it inhibits the socially optimal exercise of discretion to exclude low quality bidders. (JEL D73, H11, H57, K12, K42, O17)",
       "doi": "https://doi.org/10.1257/aer.20200738",
       "url": "https://openalex.org/W3147101487",
-      "citation_count": 375,
+      "citation_count": 377,
       "source": "openalex",
       "id": "e7576091666160054c23715d8d4fa74b",
       "date_found": "2026-09-25T14:51:15.670303",
@@ -8749,7 +8749,7 @@
       "abstract": "Purpose The main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement. Design/methodology/approach The empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study’s findings. Findings Findings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective. Social implications The study provides insights into societal values that can be achieved using AI in public procurement. Originality/value This study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.",
       "doi": "https://doi.org/10.1108/jopp-05-2024-0057",
       "url": "https://openalex.org/W4406778396",
-      "citation_count": 64,
+      "citation_count": 65,
       "source": "openalex",
       "id": "2f090db79bdc77933acef1474b789925",
       "date_found": "2026-10-03T14:27:43.364126",
@@ -9645,7 +9645,7 @@
       "abstract": "This study investigates the impact of political connections on the awarding of government contracts to Canadian companies. Two-stage least squares (2SLS) analyses were performed on a sample of S&P/TSX companies from 2010 to 2014 inclusively. The results show that political connections are positively and significantly associated with the winning of government contracts. Politically connected firms obtain more government contracts and higher contract values than non-connected firms. Political connections thus appear to be directly associated with securing government contracts in the Canadian context. Firms can view political connections as a non-market, long-term strategy to help them gain competitive advantages and improve their performance. Accordingly, they tend to appoint directors and managers taking these connections and the advantages that can be gained into account. However, they must seriously consider the cost-benefit ratio of this strategy. For example, the costs incurred could be ethical in nature and firms could find themselves in a position of conflict of interest that could lead to extensive negative media exposure. These results alert regulatory and governmental organizations to the need for them to remain vigilant and to strengthen corporate governance regulations to prevent the excesses and abuses that could arise from firms’ political actions. Our study is the first to demonstrate a direct relationship between corporate political connections and government contracts in the Canadian context. The results confirm the growing interdependence between politics and business, particularly the increase in the number of corporate actions intended to influence government decisions.",
       "doi": "https://doi.org/10.5539/ijef.v8n2p19",
       "url": "https://openalex.org/W2261590623",
-      "citation_count": 27,
+      "citation_count": 28,
       "source": "openalex",
       "id": "50a4865966413d2b4b5aa11000eff1b5",
       "date_found": "2026-10-03T14:27:57.806969",
