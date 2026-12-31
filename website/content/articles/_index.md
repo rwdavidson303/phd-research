@@ -6,7 +6,7 @@ weight: 6
 
 ## Article Database
 
-**791 total articles** in the database | Last updated: December 30, 2026
+**791 total articles** in the database | Last updated: December 31, 2026
 
 Articles are discovered automatically each day through searches of OpenAlex. Click any title to read the original article.
 
@@ -19,7 +19,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | # | Article | Authors | Year | Journal | Citations |
 |---|---------|---------|------|---------|-----------|
 | 1 | [Competition under Incomplete Contracts and the Design of Procurement P...](https://doi.org/10.1257/aer.20221345) | R. Carril; Andrés González-Lira; M. S. W... | 2026 | The American Economic Review | 7 |
-| 2 | [The Economics of Public Procurement](https://doi.org/10.1111/joes.70194) | Francesco Decarolis; Stjepan Srhoj | 2026 | Journal of Economic Surveys | 5 |
+| 2 | [The Economics of Public Procurement](https://doi.org/10.1111/joes.70194) | Francesco Decarolis; Stjepan Srhoj | 2026 | Journal of Economic Surveys | 6 |
 | 3 | [Procurement with manipulation](https://doi.org/10.1016/j.jpubeco.2026.105576) | Decio Coviello; Andrea Guglielmo; Claris... | 2026 | Journal of Public Economics | 5 |
 | 4 | [Value for money in public procurement in Tanzania – an outcome of acco...](https://doi.org/10.1108/baj-04-2024-0023) | Honest Fidelis Kimario; Faustine Peter P... | 2026 | Business Analyst Journal | 1 |
 | 5 | [Governing the algorithm: a conceptual review of strategic AI oversight...](https://doi.org/10.1007/s00146-026-03207-2) | Kim Chin Jean Gan; Barbara Wilczek-Stron... | 2026 | AI & Society | 1 |
@@ -188,7 +188,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 168 | [Study the delays and conflicts for construction projects and their mut...](https://doi.org/10.1016/j.asej.2022.101815) | Junaid Tariq; Syed Shujaa Safdar Gardezi | 2022 | Ain Shams Engineering Journal | 104 |
 | 169 | [Capturing the value creation in public procurement: A practice-based v...](https://doi.org/10.1016/j.pursup.2021.100745) | Iryna Malacina; Elina Karttunen; Aki Jää... | 2022 | Journal of Purchasing and Supp... | 102 |
 | 170 | [Mainstreaming sustainable innovation: unlocking the potential of natur...](https://doi.org/10.1016/j.envsci.2022.02.017) | Linjun Xie; Harriet Bulkeley; Laura Toze... | 2022 | Environmental Science & Policy | 67 |
-| 171 | [Market dialogue in public procurement: Buyer-supplier interfaces and r...](https://doi.org/10.1016/j.indmarman.2022.04.004) | Anne-Maria Holma; Maren Wiktorin Østense... | 2022 | Industrial Marketing Managemen... | 63 |
+| 171 | [Market dialogue in public procurement: Buyer-supplier interfaces and r...](https://doi.org/10.1016/j.indmarman.2022.04.004) | Anne-Maria Holma; Maren Wiktorin Østense... | 2022 | Industrial Marketing Managemen... | 64 |
 | 172 | [Public food procurement from family farming: A food system and social ...](https://doi.org/10.1016/j.foodpol.2022.102325) | Daniel Gaitán‐Cremaschi; Laurens Klerkx;... | 2022 | Food Policy | 50 |
 | 173 | [HLA-matching with PTCy: a reanalysis of a CIBMTR dataset with propensi...](https://doi.org/10.1182/bloodadvances.2022007741) | Alexander Joseph Ambinder; Tania Jain; H... | 2022 | Blood Advances | 39 |
 | 174 | [Academic research on renewable electricity auctions: Taking stock and ...](https://doi.org/10.1016/j.enpol.2022.113305) | Pablo del Rı́o; Christoph P. Kiefer | 2022 | Energy Policy | 36 |
@@ -249,7 +249,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 229 | [Essays on Networks in Auctions](https://openalex.org/W3166280771) | Robert Press | 2021 | SHAREOK (University of Oklahom... | 0 |
 | 230 | [A SARS-CoV-2 protein interaction map reveals targets for drug repurpos...](https://doi.org/10.1038/s41586-020-2286-9) | David E. Gordon; Gwendolyn Μ. Jang; Mehd... | 2020 | Nature | 4,856 |
 | 231 | [A strategic framework for artificial intelligence in marketing](https://doi.org/10.1007/s11747-020-00749-9) | Ming‐Hui Huang; Roland T. Rust | 2020 | Journal of the Academy of Mark... | 1,934 |
-| 232 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 380 |
+| 232 | [Public Procurement in Law and Practice](https://doi.org/10.1257/aer.20200738) | Erica Bosio; Simeon Djankov; Edward L. G... | 2020 | American Economic Review | 385 |
 | 233 | [Impacts of a national lockdown on smallholder farmers’ income and food...](https://doi.org/10.1016/j.worlddev.2020.105069) | Francisco Ceballos; Samyuktha Kannan; Be... | 2020 | World Development | 265 |
 | 234 | [Famotidine Use Is Associated With Improved Clinical Outcomes in Hospit...](https://doi.org/10.1053/j.gastro.2020.05.053) | Daniel E. Freedberg; Joseph Conigliaro; ... | 2020 | Gastroenterology | 261 |
 | 235 | [Government Procurement and Changes in Firm Transparency](https://doi.org/10.2308/tar-2018-0343) | Delphine Samuels | 2020 | The Accounting Review | 197 |
@@ -297,7 +297,7 @@ Articles are discovered automatically each day through searches of OpenAlex. Cli
 | 277 | [Grand corruption and government change: an analysis of partisan favori...](https://doi.org/10.1007/s10610-019-09416-4) | Elizabeth Dávid‐Barrett; Mihály Fazekas | 2019 | European Journal on Criminal P... | 178 |
 | 278 | [Business on Chain: A Comparative Case Study of Five Blockchain-Inspire...](https://doi.org/10.17705/1jais.00568) | Alain Yee‐Loong Chong; Eric T.K. Lim; Xi... | 2019 | Journal of the Association for... | 141 |
 | 279 | [A governance framework for algorithmic accountability and transparency](https://doi.org/10.2861/59990) | Ansgar Koene; Chris Clifton; Yohko Hatad... | 2019 | Repository@Nottingham (Univers... | 106 |
-| 280 | [Sustainable Public Procurement—External Forces and Accountability](https://doi.org/10.3390/su11205696) | Rob Vluggen; Cees Johannes Gelderman; Ja... | 2019 | Sustainability | 99 |
+| 280 | [Sustainable Public Procurement—External Forces and Accountability](https://doi.org/10.3390/su11205696) | Rob Vluggen; Cees Johannes Gelderman; Ja... | 2019 | Sustainability | 100 |
 | 281 | [Financing for Water—Water for Financing: A Global Review of Policy and...](https://doi.org/10.3390/su11030821) | Guy J. Alaerts | 2019 | Sustainability | 91 |
 | 282 | [Determinants and Values of Willingness to Pay for Water Quality Improv...](https://doi.org/10.3390/su11174690) | Rodgers Makwinja; Ishmael Bobby Mphangwe... | 2019 | Sustainability | 71 |
 | 283 | [Innovation and standardization as drivers of companies’ success in pub...](https://doi.org/10.1007/s10961-019-09716-1) | Knut Blind; Jakob Pohlisch; Anne Rainvil... | 2019 | The Journal of Technology Tran... | 66 |

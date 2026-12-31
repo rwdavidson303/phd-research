@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T20:52:02.293553",
+    "last_updated": "2026-12-31T17:37:06.147473",
     "total_articles": 791,
-    "last_search_date": "2026-12-30"
+    "last_search_date": "2026-12-31"
   },
   "articles": [
     {
@@ -8035,7 +8035,7 @@
       "abstract": "Previous studies have suggested that public procurement promotes transactional and standardized interfaces between public buyers and suppliers. The use of more interactive and translational interfaces in market dialogues during the pre-tender phase of public procurement has received limited academic interest. Based on a multiple-case study, this paper aims to address this research gap by focusing on public buyer-supplier interfaces and the buyer's and the suppliers' abilities to interact during market dialogues. Thereby, we contribute to the literature on public procurement and supplier management. First, we enrich the interface framework by showing that interaction can be achieved in market dialogues and highlighting that the dialogues do not necessarily feature only one interface but may contain a configuration of interfaces varying by interface type and sequencing. Second, we elaborate on the subdimensions of the public buyer's and the suppliers' relational abilities, which influence the buyer-supplier interfaces obtained through the market dialogue. We offer implications for organizing market dialogues in public procurement.",
       "doi": "https://doi.org/10.1016/j.indmarman.2022.04.004",
       "url": "https://openalex.org/W4224433817",
-      "citation_count": 63,
+      "citation_count": 64,
       "source": "openalex",
       "id": "95a3e9e6c08153032de79084fdd76317",
       "date_found": "2026-08-03T12:49:22.208181",
@@ -8595,7 +8595,7 @@
       "abstract": "We examine a new dataset of public procurement laws, practice, and outcomes in 187 countries. We measure regulation as restrictions on the discretion of the procuring entities. We find that laws and practice are highly correlated with each other across countries, and better practice is correlated with better outcomes, but laws themselves are not correlated with outcomes. A closer look shows that stricter laws correlate with improved outcomes, but only in countries with low public sector capacity. We present a model of procurement in which both regulatory rules and public sector capacity determine procurement outcomes. In the model, regulation is effective in countries with low public sector capacity, but not in countries with high capacity because it inhibits the socially optimal exercise of discretion to exclude low quality bidders. (JEL D73, H11, H57, K12, K42, O17)",
       "doi": "https://doi.org/10.1257/aer.20200738",
       "url": "https://openalex.org/W3147101487",
-      "citation_count": 380,
+      "citation_count": 385,
       "source": "openalex",
       "id": "e7576091666160054c23715d8d4fa74b",
       "date_found": "2026-09-25T14:51:15.670303",
@@ -10051,7 +10051,7 @@
       "abstract": "Public agencies feel the need to advance sustainability and use procurement as an instrument to do so. Many studies focused on internal forces, explaining the limited success of sustainable public procurement. This study focused on how external forces are able to hold municipalities accountable for sustainable procurement. Three mid-sized Dutch municipalities were investigated through an extensive document study and 34 semi-structured interviews. The results show minor legal pressure to enforce sustainable procurement. National legislation, guidelines and principles are considered non-binding, due to a lack of penalties in the case of non-compliance. Real pressure stems from lobbying by branch organizations and political pressure initiated by citizens. In contrast with the New Public Management principles, municipalities appear to place more emphasis on legal and financial accountability, in contrast to performance accountability. Accountants mainly focus on legitimacy and the finance department only monitors spending within budget. The hybrid organization of the procurement function seems to impede sustainability development. Only the larger projects are subject to sustainability requirements, set by centralized purchasing departments. Smaller projects, responsible for 2/3 of the total spend are managed by decentralized groups, remaining under the radar of sustainability policies.",
       "doi": "https://doi.org/10.3390/su11205696",
       "url": "https://openalex.org/W2980881677",
-      "citation_count": 99,
+      "citation_count": 100,
       "source": "openalex",
       "id": "4a8bfd1d3ffc8106a5d374ce54541f87",
       "date_found": "2026-10-07T17:05:35.324964",
@@ -10611,7 +10611,7 @@
       "abstract": "Public procurement accounts for 12.7% of GDP across OECD countries, making its design central to the efficiency and impact of public spending. This paper surveys the economics of public procurement across five stages: demand planning, tender preparation, bidding and contract allocation, contract execution, and economic consequences. It introduces the concept of a procurement wedge, defined as the gap between outcomes achievable under an efficient process and those realised in practice. The literature shows that procurement design shapes competition, prices, cost overruns, delays, quality, and firm performance, with effects varying across market and institutional settings. Competition can lower prices, but restrictive tender design limits participation, while renegotiation and cost overruns can erode savings during execution. Procurement also involves trade‐offs between cost efficiency and broader objectives, including industrial development, innovation, and environmental sustainability. The paper concludes by proposing a What Works for Public Procurement platform to build cumulative evidence on effective institutional designs and their wider economic and social benefits.",
       "doi": "https://doi.org/10.1111/joes.70194",
       "url": "https://openalex.org/W7117379519",
-      "citation_count": 5,
+      "citation_count": 6,
       "source": "openalex",
       "id": "c1ab4c467c17911f5ee856540443aac5",
       "date_found": "2026-11-28T17:51:57.565723",
