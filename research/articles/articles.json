@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T17:37:06.147473",
-    "total_articles": 791,
-    "last_search_date": "2026-12-31"
+    "last_updated": "2027-01-01T17:49:46.907135",
+    "total_articles": 792,
+    "last_search_date": "2027-01-01"
   },
   "articles": [
     {
@@ -574,7 +574,7 @@
       "abstract": "Objective This study aimed to evaluate the impact of the National Centralized Drug Procurement (NCDP) policy on chemical pharmaceutical enterprises’ R&D investment and provide references for improving NCDP policy design and encouraging innovation in the pharmaceutical industry. Methods Using the panel data of 102 Shanghai and Shenzhen A-share listed enterprises from 2016 to 2022 under the chemical pharmaceutical classification of Shenwan in Wind database as the research sample, this study developed difference-in-differences (DID) models on bid-winning and bid-non-winning enterprises, respectively, to evaluate the impact of NCDP policy on their R&D investment. In addition, this study tested the heterogeneity of bid-winning enterprises based on the bid success rate, the decline of drug price, and enterprise size. Results The NCDP policy could encourage chemical pharmaceutical companies to increase R&D investment, but the low bid success rate and excessive drug price reduction would reduce their R&D enthusiasm, especially for small- and medium-sized enterprises. Discussion It is suggested that the NCDP policy should be further improved: first, revise the bidding rule of the NCDP policy and increase the bid success rate so that more enterprises can win bids, and second, to solve the problem of excessive drug price reduction, evaluate the rationality of bid-winning prices, and introduce a two-way selection mechanism between medical institutions and supply enterprises. Integrate pharmacoeconomic evaluation into the NCDP rules to form a benign competition among enterprises. Third, attention should be paid to supporting policies for small- and medium-sized enterprises. By increasing procurement volume, shortening payment time limits, and increasing the proportion of advance payments, enterprises’ cash flow shortages can be alleviated, thus achieving fairness and inclusiveness in the implementation of the NCDP policy.",
       "doi": "10.3389/fpubh.2024.1402581",
       "url": "https://www.semanticscholar.org/paper/cc5b446d5b626e90c264455841244fe2d02dd97c",
-      "citation_count": 15,
+      "citation_count": 16,
       "search_query": "difference-in-differences procurement policy",
       "source": "semantic_scholar",
       "date_found": "2026-02-08T13:18:14.878225"
@@ -1904,7 +1904,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1007/s10610-019-09416-4",
       "url": "https://openalex.org/W2948221424",
-      "citation_count": 178,
+      "citation_count": 179,
       "search_query": "incumbent advantage procurement tender steering",
       "source": "openalex",
       "date_found": "2026-02-08T13:17:36.500519"
@@ -4480,7 +4480,7 @@
       "abstract": "As government responds to demands to become more efficient and effective, procurement professionals are expected to focus primarily on the strategic aspects of procurement and less on routine transactions. In reality, public procurement masks the ability of government to transform taxes and other revenues into consumption by government institutions at federal, state and local levels, ostensibly for the public good. Public purchasers are told by their professional institutions and their private sector peers to be more proactive and less reactive in order to add greater value to their organization. However, tradition has decreed that procurement processes are managed by “unglamorous individuals” (Stewart, 1994) who are required, first and foremost, to satisfy the complex accountability processes of the government, an administrative principle, which is reinforced by recent failures of corporate financial governance. Furthermore, a search of contemporary literature shows little evidence that public procurement has penetrated the theoretical boundaries of public management or strategic management despite the profession's efforts over more than a decade to develop its profile. This paper explores two contemporary dilemmas: the boundaries of public procurement within the context of public administration and the mask of public accountability, which impedes the integration of public procurement into public administration (PA) and strategic theory.",
       "doi": "https://doi.org/10.1108/jopp-05-03-2005-b005",
       "url": "https://openalex.org/W2399263718",
-      "citation_count": 144,
+      "citation_count": 145,
       "search_query": "public value theory procurement",
       "source": "openalex",
       "date_found": "2026-02-08T13:16:40.483082"
@@ -6285,7 +6285,7 @@
       "abstract": "Abstract This paper investigates the consequences of bureaucratic discretion in public procurement. I exploit a Hungarian policy reform, which allows a “high-discretion” procedure below a certain contract value. At the threshold, I document large discontinuities both in procurement outcomes and in the density of contract values, which indicates that buyers manipulate contract values to avoid auctions. I combine the reform and a structural model to find that discretion increases prices and results in the selection of less productive contractors. I also show that high discretion benefits firms with connections to the party of the central government. I use the structural model to document that public buyers are willing to sacrifice more contract value to increase their discretion if more connected firms are operating in the market. I also use the model to simulate the effects of counterfactual procurement thresholds on different procurement outcomes.",
       "doi": "https://doi.org/10.1093/jeea/jvad017",
       "url": "https://openalex.org/W4323349433",
-      "citation_count": 117,
+      "citation_count": 119,
       "source": "openalex",
       "id": "8f8f28c462f436e1061cadfd105f4022",
       "date_found": "2026-06-09T12:30:12.293528",
@@ -8595,7 +8595,7 @@
       "abstract": "We examine a new dataset of public procurement laws, practice, and outcomes in 187 countries. We measure regulation as restrictions on the discretion of the procuring entities. We find that laws and practice are highly correlated with each other across countries, and better practice is correlated with better outcomes, but laws themselves are not correlated with outcomes. A closer look shows that stricter laws correlate with improved outcomes, but only in countries with low public sector capacity. We present a model of procurement in which both regulatory rules and public sector capacity determine procurement outcomes. In the model, regulation is effective in countries with low public sector capacity, but not in countries with high capacity because it inhibits the socially optimal exercise of discretion to exclude low quality bidders. (JEL D73, H11, H57, K12, K42, O17)",
       "doi": "https://doi.org/10.1257/aer.20200738",
       "url": "https://openalex.org/W3147101487",
-      "citation_count": 385,
+      "citation_count": 390,
       "source": "openalex",
       "id": "e7576091666160054c23715d8d4fa74b",
       "date_found": "2026-09-25T14:51:15.670303",
@@ -8749,7 +8749,7 @@
       "abstract": "Purpose The main purpose of this study is to enhance knowledge regarding the early stages of planning for and adopting artificial intelligence (AI) in governmental public procurement. While there are numerous studies on AI and procurement in private companies, there is limited information on AI and public procurement. Design/methodology/approach The empirical data consists of information obtained from 18 semi-structured interviews with procurement managers and individuals involved in the development of procurement at governmental agencies. Additionally, a workshop was conducted with the respondents to discuss and validate the study’s findings. Findings Findings indicate a generally low level of AI maturity in previous research and within the investigated governmental agencies. The perceived benefits of AI primarily revolve around improved operational capabilities, potential for certain process efficiencies and the ability to enhance monitoring through AI. Various challenges related to organizational, process, technological and data management were highlighted. Findings also indicate that perceived benefits and value created by AI can be viewed from a short-term perspective to a long-term perspective. Social implications The study provides insights into societal values that can be achieved using AI in public procurement. Originality/value This study provides a new perspective on AI in public procurement by focusing on governmental agencies. It explores the perceived benefits, interests and challenges associated with AI implementation in public procurement. Furthermore, this study discusses the potential outcomes of incorporating AI in public procurement and the impact it may have on the values created by the public service, both short- and long term.",
       "doi": "https://doi.org/10.1108/jopp-05-2024-0057",
       "url": "https://openalex.org/W4406778396",
-      "citation_count": 65,
+      "citation_count": 66,
       "source": "openalex",
       "id": "2f090db79bdc77933acef1474b789925",
       "date_found": "2026-10-03T14:27:43.364126",
@@ -10289,7 +10289,7 @@
       "abstract": "",
       "doi": "https://doi.org/10.1016/j.ijforecast.2020.06.006",
       "url": "https://openalex.org/W2901687301",
-      "citation_count": 192,
+      "citation_count": 194,
       "source": "openalex",
       "id": "2e0ddd12edcc0a374cb57ef30aed0cf5",
       "date_found": "2026-11-11T17:33:00.104739",
@@ -11078,6 +11078,20 @@
       "id": "d41600e9d5b567235dc6a6d7b8e5c322",
       "date_found": "2026-12-28T20:28:04.969907",
       "search_query": "propensity score matching public administration"
+    },
+    {
+      "title": "Global strategic benchmarking, critical capabilities and performance of aerospace subcontractors",
+      "authors": "Élisabeth Lefebvre; Louis A. Lefebvre",
+      "year": 1998,
+      "journal": "Technovation",
+      "abstract": "",
+      "doi": "https://doi.org/10.1016/s0166-4972(98)00013-3",
+      "url": "https://openalex.org/W2073465594",
+      "citation_count": 47,
+      "source": "openalex",
+      "id": "7b2495a73f30c9eaece1446c607f4dd2",
+      "date_found": "2027-01-01T17:49:41.306181",
+      "search_query": "strategic underbidding government contracts"
     }
   ]
 }
